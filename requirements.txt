@@ -1,0 +1,16 @@
+openai>=1.59
+numpy>=1.26
+faiss-cpu>=1.9
+tiktoken>=0.8
+openapi-spec-validator>=0.7
+scipy>=1.13
+scikit-learn>=1.5
+pandas>=2.2
+pydantic>=2.9
+pytest>=8.0
+
+# Only for the local embedders (--embedder bge / nvidia); NV-Embed-v2 needs a GPU or lots of RAM:
+# sentence-transformers>=3.0
+# torch>=2.5
+# einops>=0.8
+matplotlib>=3.8

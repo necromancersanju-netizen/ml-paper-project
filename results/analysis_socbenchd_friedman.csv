@@ -1,0 +1,4 @@
+embedder,k,scope,p,significant
+ollama_nomic-embed-text,10,all domains,1.0098005556223553e-21,True
+ollama_nomic-embed-text,20,all domains,2.769748443368594e-24,True
+ollama_nomic-embed-text,5,all domains,2.0615795128456057e-19,True

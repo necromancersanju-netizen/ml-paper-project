@@ -1,0 +1,5411 @@
+{
+  "name": "restbench",
+  "results": [
+    {
+      "name": "restbench",
+      "measurements": {
+        "recall": 0.6415094339622641,
+        "precision": 0.15159235668789808,
+        "f1": 0.2452344152498712,
+        "token": 26865.414012738853
+      },
+      "entries": [
+        {
+          "query": "Make me a playlist containing three songs of Mariah Carey and name it 'Love Mariah'",
+          "solution": [
+            "GET /search",
+            "GET /me",
+            "POST /users/{user_id}/playlists",
+            "POST /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/playlists",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 4765,
+          "chunk_tokens": [
+            429,
+            930,
+            555,
+            451,
+            488,
+            416,
+            299,
+            557,
+            410,
+            230
+          ]
+        },
+        {
+          "query": "Add the first song of The Dark Side of the Moon in my playback queue",
+          "solution": [
+            "GET /search",
+            "GET /albums/{id}/tracks",
+            "POST /me/player/queue"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /me/player/next",
+            "POST /me/player/previous",
+            "POST /me/player/queue",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 4160,
+          "chunk_tokens": [
+            930,
+            376,
+            236,
+            557,
+            199,
+            555,
+            451,
+            429,
+            230,
+            197
+          ]
+        },
+        {
+          "query": "Add Summertime Sadness by Lana Del Rey in my first playlist",
+          "solution": [
+            "GET /search",
+            "GET /me/playlists",
+            "POST /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/playlists",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 4607,
+          "chunk_tokens": [
+            429,
+            555,
+            930,
+            557,
+            451,
+            488,
+            230,
+            410,
+            299,
+            258
+          ]
+        },
+        {
+          "query": "Skip to the next track and set the volume to 60",
+          "solution": [
+            "POST /me/player/next",
+            "PUT /me/player/volume"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}/tracks",
+            "GET /me/player/currently-playing",
+            "POST /me/player/next",
+            "POST /me/player/previous",
+            "POST /playlists/{playlist_id}/tracks",
+            "PUT /me/player/repeat",
+            "PUT /me/player/volume",
+            "PUT /me/tracks"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 3629,
+          "chunk_tokens": [
+            239,
+            199,
+            197,
+            416,
+            451,
+            410,
+            280,
+            271,
+            930,
+            236
+          ]
+        },
+        {
+          "query": "Put the song now being played into My Music",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "PUT /me/tracks"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /me/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/play",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 4710,
+          "chunk_tokens": [
+            236,
+            581,
+            930,
+            555,
+            230,
+            416,
+            429,
+            451,
+            472,
+            410
+          ]
+        },
+        {
+          "query": "Append the first song of the newest album of my following first artist to my player queue",
+          "solution": [
+            "GET /me/following",
+            "GET /artists/{id}/albums",
+            "GET /albums/{id}/tracks",
+            "POST /me/player/queue"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/top-tracks",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /me/player/queue",
+            "POST /me/player/previous",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums"
+          ],
+          "recall": 0.25,
+          "precision": 0.1,
+          "token": 3150,
+          "chunk_tokens": [
+            307,
+            193,
+            410,
+            357,
+            223,
+            414,
+            555,
+            258,
+            234,
+            199
+          ]
+        },
+        {
+          "query": "Follow the artist of the song now playing",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "GET /tracks/{id}",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "GET /recommendations",
+            "PUT /me/following",
+            "PUT /me/player/play"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 4206,
+          "chunk_tokens": [
+            559,
+            409,
+            236,
+            271,
+            600,
+            258,
+            223,
+            307,
+            581,
+            762
+          ]
+        },
+        {
+          "query": "Play a song from Taylor Swift's newest album",
+          "solution": [
+            "GET /search",
+            "GET /artists/{id}/albums",
+            "PUT /me/player/play"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}",
+            "GET /artists/{id}/albums",
+            "GET /browse/new-releases",
+            "GET /me/player/currently-playing",
+            "GET /me/tracks",
+            "GET /movie/latest",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 4603,
+          "chunk_tokens": [
+            236,
+            357,
+            307,
+            451,
+            230,
+            930,
+            557,
+            230,
+            429,
+            876
+          ]
+        },
+        {
+          "query": "play me some quiet songs",
+          "solution": [
+            "GET /search",
+            "PUT /me/player/play"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/recently-played",
+            "GET /me/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/play",
+            "PUT /me/player/volume",
+            "PUT /me/tracks"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 4698,
+          "chunk_tokens": [
+            555,
+            416,
+            930,
+            451,
+            581,
+            472,
+            414,
+            230,
+            239,
+            410
+          ]
+        },
+        {
+          "query": "Follow the artist of the first song recently played",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "GET /tracks/{id}",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /recommendations",
+            "PUT /me/following"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 4097,
+          "chunk_tokens": [
+            559,
+            409,
+            258,
+            271,
+            307,
+            236,
+            223,
+            600,
+            472,
+            762
+          ]
+        },
+        {
+          "query": "Switch to the next song and set the single track repeat mode",
+          "solution": [
+            "POST /me/player/next",
+            "PUT /me/player/repeat"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /tracks/{id}",
+            "POST /me/player/previous",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/repeat",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 4208,
+          "chunk_tokens": [
+            280,
+            199,
+            451,
+            236,
+            302,
+            930,
+            429,
+            416,
+            555,
+            410
+          ]
+        },
+        {
+          "query": "Save Jay Chou's album Mojito",
+          "solution": [
+            "GET /search",
+            "PUT /me/albums"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "GET /albums/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/albums",
+            "GET /tv/latest",
+            "PUT /me/albums",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 3983,
+          "chunk_tokens": [
+            410,
+            307,
+            230,
+            234,
+            414,
+            429,
+            416,
+            410,
+            875,
+            258
+          ]
+        },
+        {
+          "query": "Rename my first playlist to \"My First\"",
+          "solution": [
+            "GET /me/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 4945,
+          "chunk_tokens": [
+            429,
+            451,
+            299,
+            930,
+            555,
+            557,
+            488,
+            410,
+            410,
+            416
+          ]
+        },
+        {
+          "query": "Remove following from the artist of the currently playing music",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "GET /tracks/{id}",
+            "DELETE /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "PUT /me/following"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 3724,
+          "chunk_tokens": [
+            600,
+            559,
+            409,
+            271,
+            307,
+            223,
+            410,
+            236,
+            451,
+            258
+          ]
+        },
+        {
+          "query": "Pause playback, turn down the volume and resume playing",
+          "solution": [
+            "PUT /me/player/pause",
+            "PUT /me/player/volume",
+            "PUT /me/player/play"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "POST /me/player/queue",
+            "PUT /me/player/pause",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat",
+            "PUT /me/player/volume",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 3503,
+          "chunk_tokens": [
+            581,
+            184,
+            239,
+            280,
+            255,
+            451,
+            472,
+            376,
+            429,
+            236
+          ]
+        },
+        {
+          "query": "Add songs from the current playing queue to a new playlist called \"Current\"",
+          "solution": [
+            "GET /me/player/queue",
+            "GET /me",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /browse/new-releases",
+            "GET /me/player/queue",
+            "GET /me/player/recently-played",
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "POST /me/player/queue",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.75,
+          "precision": 0.3,
+          "token": 4550,
+          "chunk_tokens": [
+            429,
+            555,
+            930,
+            299,
+            376,
+            451,
+            357,
+            488,
+            193,
+            472
+          ]
+        },
+        {
+          "query": "What is the name of the song I playing right now?",
+          "solution": [
+            "GET /me/player/currently-playing"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /tracks/{id}",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/play",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 4002,
+          "chunk_tokens": [
+            236,
+            581,
+            230,
+            472,
+            555,
+            258,
+            302,
+            429,
+            451,
+            488
+          ]
+        },
+        {
+          "query": "Remove the first album from my music",
+          "solution": [
+            "GET /me/albums",
+            "DELETE /me/albums"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /me/albums",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}/tracks",
+            "PUT /me/albums"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 3514,
+          "chunk_tokens": [
+            414,
+            410,
+            410,
+            230,
+            451,
+            307,
+            234,
+            271,
+            557,
+            230
+          ]
+        },
+        {
+          "query": "Show me the albums I saved",
+          "solution": [
+            "GET /me/albums"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "GET /albums/{id}",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}/tracks",
+            "GET /search/collection",
+            "PUT /me/albums"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 3419,
+          "chunk_tokens": [
+            410,
+            234,
+            230,
+            230,
+            414,
+            307,
+            271,
+            357,
+            557,
+            409
+          ]
+        },
+        {
+          "query": "Follow the artist of the song which is playing right now.",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "GET /tracks/{id}",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "GET /me/top/{type}",
+            "GET /me/tracks",
+            "PUT /me/following"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 3506,
+          "chunk_tokens": [
+            559,
+            236,
+            409,
+            258,
+            600,
+            271,
+            307,
+            223,
+            413,
+            230
+          ]
+        },
+        {
+          "query": "Recommend me some tracks with the same genre of the music currently playing",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "GET /search"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/top-tracks",
+            "GET /genre/tv/list",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /me/tracks",
+            "GET /recommendations",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/tracks"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 3804,
+          "chunk_tokens": [
+            762,
+            416,
+            236,
+            410,
+            472,
+            230,
+            194,
+            258,
+            555,
+            271
+          ]
+        },
+        {
+          "query": "Append the first track in The Beatle's newest album to my 'My Rock' playlist",
+          "solution": [
+            "GET /search",
+            "GET /artists/{id}/albums",
+            "POST /playlists/{playlist_id}/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums"
+          ],
+          "recall": 0.25,
+          "precision": 0.1,
+          "token": 4626,
+          "chunk_tokens": [
+            410,
+            357,
+            930,
+            414,
+            557,
+            451,
+            234,
+            230,
+            555,
+            488
+          ]
+        },
+        {
+          "query": "Make top tracks of Taylor Swift a new playlist named \"Love Taylor\"",
+          "solution": [
+            "GET /artists/{id}/top-tracks",
+            "GET /me",
+            "POST /users/{user_id}/playlists",
+            "POST /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/top-tracks",
+            "GET /browse/new-releases",
+            "GET /me/playlists",
+            "GET /me/top/{type}",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.75,
+          "precision": 0.3,
+          "token": 4737,
+          "chunk_tokens": [
+            930,
+            451,
+            429,
+            299,
+            413,
+            357,
+            555,
+            488,
+            258,
+            557
+          ]
+        },
+        {
+          "query": "Who is my favorite artist?",
+          "solution": [
+            "GET /me/top/{type}"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/albums",
+            "GET /me/following",
+            "GET /me/top/{type}",
+            "GET /person/popular",
+            "PUT /me/following"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 18579,
+          "chunk_tokens": [
+            223,
+            271,
+            409,
+            307,
+            559,
+            258,
+            413,
+            234,
+            15305,
+            600
+          ]
+        },
+        {
+          "query": "Give me a song of my favorite artist",
+          "solution": [
+            "GET /me/top/{type}",
+            "GET /artists/{id}"
+          ],
+          "retrieved": [
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "GET /me/top/{type}",
+            "GET /me/tracks",
+            "PUT /me/albums",
+            "PUT /me/following"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 3316,
+          "chunk_tokens": [
+            258,
+            223,
+            307,
+            559,
+            271,
+            230,
+            410,
+            236,
+            413,
+            409
+          ]
+        },
+        {
+          "query": "Delete all music from my 'My R&B' playlist and rename it as 'Test'",
+          "solution": [
+            "GET /me/playlists",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/playlists",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 4691,
+          "chunk_tokens": [
+            429,
+            451,
+            410,
+            414,
+            555,
+            930,
+            416,
+            557,
+            230,
+            299
+          ]
+        },
+        {
+          "query": "show me the album information of the song currently playing",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "GET /tracks/{id}"
+          ],
+          "retrieved": [
+            "GET /albums/{id}",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/top-tracks",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /me/player",
+            "GET /me/player/currently-playing",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}/tracks"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 2935,
+          "chunk_tokens": [
+            230,
+            307,
+            236,
+            234,
+            271,
+            255,
+            357,
+            230,
+            258,
+            557
+          ]
+        },
+        {
+          "query": "Pause device 'My PC' if it is now playing something",
+          "solution": [
+            "GET /me/player",
+            "PUT /me/player/pause"
+          ],
+          "retrieved": [
+            "GET /me/player",
+            "GET /me/player/currently-playing",
+            "GET /me/player/devices",
+            "GET /me/player/recently-played",
+            "POST /me/player/next",
+            "POST /me/player/queue",
+            "PUT /me/player/pause",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat",
+            "PUT /me/player/volume"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 2998,
+          "chunk_tokens": [
+            184,
+            581,
+            255,
+            239,
+            178,
+            472,
+            376,
+            236,
+            280,
+            197
+          ]
+        },
+        {
+          "query": "pause current song and resume it on 'My PC'",
+          "solution": [
+            "PUT /me/player/pause",
+            "GET /me/player/devices",
+            "PUT /me/player/play"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /me/tracks",
+            "PUT /me/albums",
+            "PUT /me/player/pause",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 3648,
+          "chunk_tokens": [
+            581,
+            184,
+            230,
+            236,
+            410,
+            280,
+            472,
+            416,
+            429,
+            410
+          ]
+        },
+        {
+          "query": "show me the name of Maroon 5's newest album",
+          "solution": [
+            "GET /search",
+            "GET /artists/{id}/albums"
+          ],
+          "retrieved": [
+            "GET /albums/{id}",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/top-tracks",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /movie/latest",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /tv/latest"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 11093,
+          "chunk_tokens": [
+            357,
+            230,
+            307,
+            234,
+            876,
+            4531,
+            875,
+            3154,
+            271,
+            258
+          ]
+        },
+        {
+          "query": "Recommend more artists base on my first following artist",
+          "solution": [
+            "GET /me/following",
+            "GET /artists/{id}/related-artists"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/playlists",
+            "GET /me/top/{type}",
+            "GET /recommendations",
+            "PUT /me/following"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 4101,
+          "chunk_tokens": [
+            409,
+            559,
+            271,
+            762,
+            600,
+            223,
+            307,
+            258,
+            413,
+            299
+          ]
+        },
+        {
+          "query": "Unfollow the artist of the song now playing and skip to the next song",
+          "solution": [
+            "GET /me/player/currently-playing",
+            "DELETE /me/following",
+            "POST /me/player/next"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/player/currently-playing",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /me/player/next",
+            "POST /me/player/previous",
+            "PUT /me/following"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 3635,
+          "chunk_tokens": [
+            197,
+            199,
+            559,
+            271,
+            236,
+            600,
+            451,
+            258,
+            557,
+            307
+          ]
+        },
+        {
+          "query": "Follow Taylor Swift",
+          "solution": [
+            "GET /search",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "GET /me/top/{type}",
+            "GET /person/popular",
+            "GET /tv/popular",
+            "POST /me/player/next",
+            "PUT /me/following"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 23499,
+          "chunk_tokens": [
+            559,
+            600,
+            409,
+            271,
+            15305,
+            197,
+            5251,
+            258,
+            413,
+            236
+          ]
+        },
+        {
+          "query": "Make my top tracks a new playlist called 'My Top'",
+          "solution": [
+            "GET /me/top/{type}",
+            "GET /me",
+            "POST /users/{user_id}/playlists",
+            "POST /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/player/recently-played",
+            "GET /me/playlists",
+            "GET /me/top/{type}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.75,
+          "precision": 0.3,
+          "token": 4780,
+          "chunk_tokens": [
+            930,
+            429,
+            555,
+            451,
+            557,
+            299,
+            413,
+            258,
+            416,
+            472
+          ]
+        },
+        {
+          "query": "Remove the first song from my playlist 'My Rock'",
+          "solution": [
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}/tracks",
+            "DELETE /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/playlists",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 4763,
+          "chunk_tokens": [
+            451,
+            410,
+            429,
+            557,
+            414,
+            230,
+            930,
+            488,
+            555,
+            299
+          ]
+        },
+        {
+          "query": "add top songs of the first of my following artist to My Music",
+          "solution": [
+            "GET /me/following",
+            "GET /artists/{id}/top-tracks",
+            "PUT /me/tracks"
+          ],
+          "retrieved": [
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/top/{type}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums",
+            "PUT /me/following"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 4483,
+          "chunk_tokens": [
+            258,
+            307,
+            413,
+            559,
+            271,
+            410,
+            930,
+            223,
+            555,
+            557
+          ]
+        },
+        {
+          "query": "Follow all the artists involved in the playlist 'My R&B'",
+          "solution": [
+            "GET /me",
+            "GET /playlists/{playlist_id}",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/following"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 4675,
+          "chunk_tokens": [
+            299,
+            559,
+            930,
+            557,
+            488,
+            307,
+            555,
+            271,
+            451,
+            258
+          ]
+        },
+        {
+          "query": "remove the second track from my playlist 'My R&B'",
+          "solution": [
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}/tracks",
+            "DELETE /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /me/player/previous",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 4671,
+          "chunk_tokens": [
+            451,
+            410,
+            557,
+            930,
+            429,
+            416,
+            236,
+            555,
+            488,
+            199
+          ]
+        },
+        {
+          "query": "remove the third track from My Music",
+          "solution": [
+            "GET /me/tracks",
+            "DELETE /me/tracks"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /me/player/previous",
+            "PUT /me/albums",
+            "PUT /me/tracks"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 3594,
+          "chunk_tokens": [
+            410,
+            451,
+            414,
+            416,
+            271,
+            230,
+            199,
+            236,
+            410,
+            557
+          ]
+        },
+        {
+          "query": "Follow all the singers involved in the song When You Believe",
+          "solution": [
+            "GET /search",
+            "GET /tracks/{id}",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/player/currently-playing",
+            "GET /me/top/{type}",
+            "GET /person/popular",
+            "GET /recommendations",
+            "PUT /me/following"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 19120,
+          "chunk_tokens": [
+            559,
+            409,
+            600,
+            271,
+            258,
+            15305,
+            236,
+            413,
+            762,
+            307
+          ]
+        },
+        {
+          "query": "Skip to the next track",
+          "solution": [
+            "POST /me/player/next"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /me/tracks",
+            "GET /tracks/{id}",
+            "POST /me/player/next",
+            "POST /me/player/previous",
+            "PUT /me/tracks"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 3184,
+          "chunk_tokens": [
+            199,
+            410,
+            197,
+            416,
+            236,
+            230,
+            472,
+            302,
+            451,
+            271
+          ]
+        },
+        {
+          "query": "Play my playlist 'My Rock'",
+          "solution": [
+            "GET /me/playlists",
+            "PUT /me/player/play"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/playlists",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/play",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 4756,
+          "chunk_tokens": [
+            429,
+            488,
+            451,
+            930,
+            299,
+            555,
+            230,
+            236,
+            557,
+            581
+          ]
+        },
+        {
+          "query": "Clear my music library and cancel all following singers",
+          "solution": [
+            "GET /me/tracks",
+            "DELETE /me/tracks",
+            "GET /me/following",
+            "DELETE /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/following",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /me/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums",
+            "PUT /me/following",
+            "PUT /me/tracks"
+          ],
+          "recall": 0.75,
+          "precision": 0.3,
+          "token": 4352,
+          "chunk_tokens": [
+            410,
+            414,
+            600,
+            416,
+            451,
+            410,
+            555,
+            230,
+            307,
+            559
+          ]
+        },
+        {
+          "query": "Create a new playlist and name it Quiet",
+          "solution": [
+            "GET /me",
+            "POST /users/{user_id}/playlists"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /browse/new-releases",
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/volume",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 4715,
+          "chunk_tokens": [
+            429,
+            451,
+            930,
+            555,
+            299,
+            488,
+            410,
+            557,
+            357,
+            239
+          ]
+        },
+        {
+          "query": "Turn down the volume to 20",
+          "solution": [
+            "PUT /me/player/volume"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums",
+            "PUT /me/player/repeat",
+            "PUT /me/player/volume",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 4534,
+          "chunk_tokens": [
+            239,
+            429,
+            451,
+            410,
+            280,
+            414,
+            930,
+            416,
+            410,
+            555
+          ]
+        },
+        {
+          "query": "Set the single track repeat mode",
+          "solution": [
+            "PUT /me/player/repeat"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/player/recently-played",
+            "GET /tracks/{id}",
+            "POST /me/player/next",
+            "POST /me/player/previous",
+            "POST /playlists/{playlist_id}/tracks",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat",
+            "PUT /me/tracks"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 4238,
+          "chunk_tokens": [
+            280,
+            199,
+            302,
+            472,
+            416,
+            197,
+            581,
+            451,
+            930,
+            410
+          ]
+        },
+        {
+          "query": "Pause playback, increase volume to 80 and switch to the next song",
+          "solution": [
+            "PUT /me/player/pause",
+            "PUT /me/player/volume",
+            "POST /me/player/next"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "POST /me/player/next",
+            "POST /playlists/{playlist_id}/tracks",
+            "PUT /me/player/pause",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat",
+            "PUT /me/player/volume",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 4117,
+          "chunk_tokens": [
+            239,
+            184,
+            581,
+            930,
+            451,
+            429,
+            280,
+            416,
+            197,
+            410
+          ]
+        },
+        {
+          "query": "Play the newest album of BIGBANG",
+          "solution": [
+            "GET /search",
+            "GET /artists/{id}/albums",
+            "PUT /me/player/play"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "GET /albums/{id}",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /me/player/currently-playing",
+            "GET /me/player/recently-played",
+            "GET /movie/latest",
+            "GET /tv/latest"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 4272,
+          "chunk_tokens": [
+            357,
+            875,
+            876,
+            307,
+            414,
+            230,
+            236,
+            472,
+            271,
+            234
+          ]
+        },
+        {
+          "query": "Follow the artist of the album Mojito",
+          "solution": [
+            "GET /search",
+            "GET /albums/{id}",
+            "PUT /me/following"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /albums/{id}",
+            "GET /artists/{id}",
+            "GET /artists/{id}/albums",
+            "GET /artists/{id}/related-artists",
+            "GET /artists/{id}/top-tracks",
+            "GET /browse/new-releases",
+            "GET /me/following",
+            "GET /recommendations",
+            "PUT /me/following"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 3976,
+          "chunk_tokens": [
+            307,
+            559,
+            409,
+            223,
+            600,
+            258,
+            271,
+            357,
+            230,
+            762
+          ]
+        },
+        {
+          "query": "Play the third song from my music library and set the single track repeat mode",
+          "solution": [
+            "GET /me/tracks",
+            "GET /tracks/{id}",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}/tracks",
+            "GET /me/player/currently-playing",
+            "GET /me/tracks",
+            "POST /me/player/previous",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/repeat",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 3997,
+          "chunk_tokens": [
+            280,
+            930,
+            451,
+            555,
+            429,
+            236,
+            416,
+            271,
+            230,
+            199
+          ]
+        },
+        {
+          "query": "Create a new playlist named 'BIGBANG' and add a song of BIGBANG to it",
+          "solution": [
+            "GET /me",
+            "POST /users/{user_id}/playlists",
+            "GET /search",
+            "POST /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /browse/new-releases",
+            "GET /me/playlists",
+            "GET /movie/popular",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "GET /recommendations",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 9152,
+          "chunk_tokens": [
+            429,
+            451,
+            930,
+            555,
+            488,
+            357,
+            299,
+            4324,
+            762,
+            557
+          ]
+        },
+        {
+          "query": "Delete all songs from my first playlist",
+          "solution": [
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "DELETE /playlists/{playlist_id}/tracks"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/playlists",
+            "GET /me/tracks",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 4763,
+          "chunk_tokens": [
+            451,
+            410,
+            299,
+            557,
+            555,
+            429,
+            230,
+            414,
+            930,
+            488
+          ]
+        },
+        {
+          "query": "Make my first playlist private",
+          "solution": [
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /me/albums",
+            "GET /me/playlists",
+            "GET /playlists/{playlist_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/tracks",
+            "PUT /playlists/{playlist_id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 4769,
+          "chunk_tokens": [
+            429,
+            299,
+            555,
+            488,
+            451,
+            557,
+            930,
+            410,
+            416,
+            234
+          ]
+        },
+        {
+          "query": "Add album Mojito to my music library",
+          "solution": [
+            "GET /search",
+            "PUT /me/albums"
+          ],
+          "retrieved": [
+            "DELETE /me/albums",
+            "GET /albums/{id}",
+            "GET /albums/{id}/tracks",
+            "GET /artists/{id}/albums",
+            "GET /browse/new-releases",
+            "GET /me/albums",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/albums"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 4265,
+          "chunk_tokens": [
+            410,
+            414,
+            357,
+            307,
+            230,
+            234,
+            930,
+            271,
+            557,
+            555
+          ]
+        },
+        {
+          "query": "Add the first song from my music library to the playback queue and enable single song repeat mode",
+          "solution": [
+            "GET /me/tracks",
+            "POST /me/player/queue",
+            "PUT /me/player/repeat"
+          ],
+          "retrieved": [
+            "DELETE /me/tracks",
+            "DELETE /playlists/{playlist_id}/tracks",
+            "GET /albums/{id}/tracks",
+            "GET /me/tracks",
+            "POST /me/player/previous",
+            "POST /me/player/queue",
+            "POST /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists",
+            "PUT /me/player/repeat",
+            "PUT /me/tracks"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 4118,
+          "chunk_tokens": [
+            280,
+            930,
+            555,
+            451,
+            376,
+            416,
+            199,
+            230,
+            271,
+            410
+          ]
+        },
+        {
+          "query": "What is my user name?",
+          "solution": [
+            "GET /me"
+          ],
+          "retrieved": [
+            "GET /me",
+            "GET /me/player",
+            "GET /me/player/currently-playing",
+            "GET /me/player/devices",
+            "GET /me/player/queue",
+            "GET /me/tracks",
+            "GET /network/{network_id}",
+            "GET /person/{person_id}",
+            "GET /playlists/{playlist_id}/tracks",
+            "POST /users/{user_id}/playlists"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 3886,
+          "chunk_tokens": [
+            178,
+            255,
+            236,
+            178,
+            193,
+            555,
+            1281,
+            223,
+            557,
+            230
+          ]
+        },
+        {
+          "query": "Pause the player",
+          "solution": [
+            "PUT /me/player/pause"
+          ],
+          "retrieved": [
+            "GET /me/player",
+            "GET /me/player/queue",
+            "GET /me/player/recently-played",
+            "POST /me/player/next",
+            "POST /me/player/previous",
+            "POST /me/player/queue",
+            "PUT /me/player/pause",
+            "PUT /me/player/play",
+            "PUT /me/player/repeat",
+            "PUT /me/player/volume"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 2976,
+          "chunk_tokens": [
+            184,
+            581,
+            376,
+            197,
+            199,
+            193,
+            239,
+            255,
+            280,
+            472
+          ]
+        },
+        {
+          "query": "give me the number of movies directed by Sofia Coppola",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 52666,
+          "chunk_tokens": [
+            190,
+            454,
+            3412,
+            4531,
+            4324,
+            876,
+            4547,
+            4524,
+            3154,
+            26654
+          ]
+        },
+        {
+          "query": "Who was the lead actor in the movie The Dark Knight?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 67959,
+          "chunk_tokens": [
+            26654,
+            13466,
+            876,
+            190,
+            3412,
+            1259,
+            8700,
+            4531,
+            4324,
+            4547
+          ]
+        },
+        {
+          "query": "Who directed the top-1 rated movie?",
+          "solution": [
+            "GET /movie/top_rated",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie",
+            "GET /tv/top_rated"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 48622,
+          "chunk_tokens": [
+            4524,
+            876,
+            5199,
+            190,
+            4324,
+            3412,
+            454,
+            26654,
+            1730,
+            1259
+          ]
+        },
+        {
+          "query": "give me a image for the collection Star Wars",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}/images"
+          ],
+          "retrieved": [
+            "GET /collection/{collection_id}",
+            "GET /collection/{collection_id}/images",
+            "GET /company/{company_id}/images",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /network/{network_id}/images",
+            "GET /person/{person_id}/images",
+            "GET /search/collection",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 9820,
+          "chunk_tokens": [
+            503,
+            595,
+            409,
+            479,
+            758,
+            965,
+            484,
+            413,
+            2060,
+            3154
+          ]
+        },
+        {
+          "query": "What is the logo of the Walt Disney?",
+          "solution": [
+            "GET /search/company",
+            "GET /company/{company_id}/images"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}/images",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /network/{network_id}/images",
+            "GET /person/{person_id}/movie_credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 36160,
+          "chunk_tokens": [
+            479,
+            484,
+            2060,
+            211,
+            595,
+            299,
+            3154,
+            965,
+            26654,
+            1259
+          ]
+        },
+        {
+          "query": "What dose the lead actor of Titanic look like?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}/images"
+          ],
+          "retrieved": [
+            "GET /artists/{id}",
+            "GET /credit/{credit_id}",
+            "GET /me",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/images",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 55130,
+          "chunk_tokens": [
+            26654,
+            1281,
+            413,
+            178,
+            595,
+            8700,
+            522,
+            223,
+            1259,
+            15305
+          ]
+        },
+        {
+          "query": "give me some reviews of the first movie that is similar to Titanic",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/similar",
+            "GET /movie/{movie_id}/reviews"
+          ],
+          "retrieved": [
+            "GET /discover/movie",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 26441,
+          "chunk_tokens": [
+            190,
+            483,
+            1730,
+            876,
+            3412,
+            454,
+            4531,
+            5694,
+            4547,
+            4524
+          ]
+        },
+        {
+          "query": "I just finished watching Titanic and I want some other movie recommendations",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/recommendations"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28374,
+          "chunk_tokens": [
+            454,
+            483,
+            190,
+            3412,
+            4524,
+            876,
+            5033,
+            4531,
+            4547,
+            4324
+          ]
+        },
+        {
+          "query": "What is the latest movie directed by Christopher Nolan?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 23158,
+          "chunk_tokens": [
+            876,
+            4547,
+            4531,
+            3154,
+            3412,
+            190,
+            4524,
+            1259,
+            211,
+            454
+          ]
+        },
+        {
+          "query": "tell me the highest rated movie directed by Martin Scorsese",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie",
+            "GET /tv/top_rated"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 51894,
+          "chunk_tokens": [
+            4524,
+            876,
+            190,
+            5199,
+            454,
+            3412,
+            4324,
+            1730,
+            4531,
+            26654
+          ]
+        },
+        {
+          "query": "Who is the director of Leonardo DiCaprio's latest movie?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/reviews",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 46875,
+          "chunk_tokens": [
+            876,
+            3412,
+            26654,
+            3154,
+            4531,
+            1259,
+            1730,
+            190,
+            522,
+            4547
+          ]
+        },
+        {
+          "query": "tell me a TV show recently directed by Catherine Hardwicke",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/tv_credits"
+          ],
+          "retrieved": [
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/season/{season_number}"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 40751,
+          "chunk_tokens": [
+            875,
+            13308,
+            5199,
+            5251,
+            299,
+            4776,
+            2428,
+            590,
+            5033,
+            2992
+          ]
+        },
+        {
+          "query": "Please recommend me some TV shows similar to Breaking Bad",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28416,
+          "chunk_tokens": [
+            5042,
+            5033,
+            299,
+            5199,
+            194,
+            590,
+            875,
+            5251,
+            3505,
+            2428
+          ]
+        },
+        {
+          "query": "Who is the director of today's most trending movie?",
+          "solution": [
+            "GET /trending/{media_type}/{time_window}",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/popular",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie",
+            "GET /trending/{media_type}/{time_window}"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 67320,
+          "chunk_tokens": [
+            4324,
+            876,
+            4350,
+            4531,
+            15305,
+            3412,
+            26654,
+            190,
+            3154,
+            4524
+          ]
+        },
+        {
+          "query": "Who is the director of the movie \"Twilight\"?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/reviews",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 59819,
+          "chunk_tokens": [
+            4531,
+            876,
+            3154,
+            1259,
+            3412,
+            26654,
+            190,
+            4547,
+            13466,
+            1730
+          ]
+        },
+        {
+          "query": "give me a photo belong to the second episode of the first season of the Witcher",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images"
+          ],
+          "retrieved": [
+            "GET /collection/{collection_id}/images",
+            "GET /movie/{movie_id}/images",
+            "GET /network/{network_id}/images",
+            "GET /person/{person_id}/images",
+            "GET /tv/{tv_id}/images",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 42403,
+          "chunk_tokens": [
+            2060,
+            965,
+            413,
+            13308,
+            484,
+            503,
+            17089,
+            595,
+            1650,
+            5336
+          ]
+        },
+        {
+          "query": "What is top-1 rated movie?",
+          "solution": [
+            "GET /movie/top_rated"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie",
+            "GET /tv/top_rated"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 22451,
+          "chunk_tokens": [
+            4524,
+            5199,
+            190,
+            4324,
+            3412,
+            454,
+            876,
+            1730,
+            1259,
+            483
+          ]
+        },
+        {
+          "query": "What is the release date of the movie \"The Matrix\"?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/release_dates"
+          ],
+          "retrieved": [
+            "GET /discover/movie",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 54841,
+          "chunk_tokens": [
+            3154,
+            4531,
+            876,
+            4547,
+            3412,
+            26654,
+            190,
+            5694,
+            1259,
+            4524
+          ]
+        },
+        {
+          "query": "Who is the most popular person?",
+          "solution": [
+            "GET /person/popular"
+          ],
+          "retrieved": [
+            "DELETE /me/following",
+            "GET /artists/{id}/top-tracks",
+            "GET /me/following",
+            "GET /me/top/{type}",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /search/person",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "PUT /me/following"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 40669,
+          "chunk_tokens": [
+            15305,
+            11394,
+            559,
+            5199,
+            413,
+            1281,
+            600,
+            5251,
+            409,
+            258
+          ]
+        },
+        {
+          "query": "Give me some cover images of movies directed by Christopher Nolan.",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits",
+            "GET /movie/{movie_id}/images"
+          ],
+          "retrieved": [
+            "GET /collection/{collection_id}/images",
+            "GET /company/{company_id}/images",
+            "GET /genre/movie/list",
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 11839,
+          "chunk_tokens": [
+            595,
+            211,
+            503,
+            479,
+            454,
+            190,
+            965,
+            3412,
+            483,
+            4547
+          ]
+        },
+        {
+          "query": "What are some common keywords associated with movie \"Titanic\"?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /discover/movie",
+            "GET /genre/movie/list",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 24345,
+          "chunk_tokens": [
+            211,
+            299,
+            3412,
+            190,
+            483,
+            4547,
+            4531,
+            454,
+            5694,
+            4524
+          ]
+        },
+        {
+          "query": "Give me a show that is currently on the air",
+          "solution": [
+            "GET /tv/on_the_air"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /me/player/currently-playing",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 28905,
+          "chunk_tokens": [
+            4776,
+            875,
+            5251,
+            4963,
+            194,
+            236,
+            5199,
+            299,
+            5033,
+            2079
+          ]
+        },
+        {
+          "query": "When is Clint Eastwood's latest movie scheduled to be released?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits",
+            "GET /movie/{movie_id}/release_dates"
+          ],
+          "retrieved": [
+            "GET /browse/new-releases",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 52569,
+          "chunk_tokens": [
+            876,
+            3154,
+            4531,
+            4547,
+            190,
+            3412,
+            357,
+            4324,
+            4524,
+            26654
+          ]
+        },
+        {
+          "query": "Give me some movie reviews about The Dark Knight",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/reviews"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 21045,
+          "chunk_tokens": [
+            1730,
+            190,
+            454,
+            3412,
+            4324,
+            876,
+            4547,
+            770,
+            4531,
+            211
+          ]
+        },
+        {
+          "query": "What are some movies that are similar to one of the movies directed by Francis Ford Coppola?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits",
+            "GET /movie/{movie_id}/similar"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 16558,
+          "chunk_tokens": [
+            483,
+            190,
+            454,
+            876,
+            3412,
+            1259,
+            211,
+            4547,
+            4531,
+            595
+          ]
+        },
+        {
+          "query": "Who is the lead actor in the latest released movie?",
+          "solution": [
+            "GET /movie/latest",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie",
+            "GET /tv/latest"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 50913,
+          "chunk_tokens": [
+            876,
+            4547,
+            3154,
+            4531,
+            26654,
+            1259,
+            875,
+            4324,
+            3412,
+            1281
+          ]
+        },
+        {
+          "query": "give me one image of the movie that is currently showing in theaters",
+          "solution": [
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}/images"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 23099,
+          "chunk_tokens": [
+            595,
+            4531,
+            876,
+            3154,
+            1259,
+            4324,
+            3412,
+            4547,
+            190,
+            211
+          ]
+        },
+        {
+          "query": "What is the most popular movie right now and what is its keywords?",
+          "solution": [
+            "GET /movie/popular",
+            "GET /movie/{movie_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /search/movie",
+            "GET /tv/popular"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28320,
+          "chunk_tokens": [
+            4324,
+            211,
+            876,
+            4524,
+            4531,
+            454,
+            3412,
+            4547,
+            190,
+            5251
+          ]
+        },
+        {
+          "query": "What are the keywords of the most popular movie right now",
+          "solution": [
+            "GET /movie/popular",
+            "GET /movie/{movie_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 23368,
+          "chunk_tokens": [
+            211,
+            4324,
+            876,
+            4531,
+            4547,
+            299,
+            4524,
+            3412,
+            190,
+            454
+          ]
+        },
+        {
+          "query": "Who has starred in a movie \"Titanic\"",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 45599,
+          "chunk_tokens": [
+            876,
+            26654,
+            3412,
+            190,
+            1259,
+            4531,
+            454,
+            4547,
+            3154,
+            522
+          ]
+        },
+        {
+          "query": "What do the logo looks like for Paramount Pictures?",
+          "solution": [
+            "GET /company/{company_id}",
+            "GET /company/{company_id}/images"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}/images",
+            "GET /credit/{credit_id}",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /network/{network_id}/images",
+            "GET /person/{person_id}/movie_credits",
+            "GET /tv/{tv_id}/images",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 50746,
+          "chunk_tokens": [
+            479,
+            484,
+            595,
+            211,
+            1259,
+            3154,
+            17089,
+            299,
+            522,
+            26654
+          ]
+        },
+        {
+          "query": "tell me where the company \"universal pictures\" was founded?",
+          "solution": [
+            "GET /search/company",
+            "GET /company/{company_id}"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}",
+            "GET /company/{company_id}/images",
+            "GET /discover/movie",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/images",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/company",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 57235,
+          "chunk_tokens": [
+            294,
+            851,
+            479,
+            595,
+            3412,
+            5694,
+            13466,
+            4531,
+            26654,
+            1259
+          ]
+        },
+        {
+          "query": "When is the movie \"Titanic\" released?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/release_dates"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 53471,
+          "chunk_tokens": [
+            3154,
+            4531,
+            876,
+            4324,
+            4547,
+            3412,
+            190,
+            26654,
+            1259,
+            4524
+          ]
+        },
+        {
+          "query": "Who has starred in the first movie of Star Wars collection?",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 54607,
+          "chunk_tokens": [
+            190,
+            876,
+            1259,
+            26654,
+            13466,
+            454,
+            3154,
+            3412,
+            4547,
+            595
+          ]
+        },
+        {
+          "query": "give me a movie cover of a movie from the collection Harry Potter",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}",
+            "GET /movie/{movie_id}/images"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 15165,
+          "chunk_tokens": [
+            595,
+            3412,
+            3154,
+            211,
+            4531,
+            1259,
+            876,
+            190,
+            454,
+            483
+          ]
+        },
+        {
+          "query": "What are some keywords for a movie of the collection The Hunger Games?",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}",
+            "GET /movie/{movie_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 21805,
+          "chunk_tokens": [
+            211,
+            190,
+            3412,
+            4531,
+            299,
+            4547,
+            454,
+            3154,
+            483,
+            4524
+          ]
+        },
+        {
+          "query": "When are the release dates for the movies of the collection The Hobbit?",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}"
+          ],
+          "retrieved": [
+            "GET /browse/new-releases",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 27174,
+          "chunk_tokens": [
+            3154,
+            4531,
+            876,
+            190,
+            3412,
+            4547,
+            357,
+            4324,
+            4524,
+            1259
+          ]
+        },
+        {
+          "query": "List movies from The Fast and the Furious collection",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/top_rated",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 15158,
+          "chunk_tokens": [
+            190,
+            3154,
+            595,
+            876,
+            454,
+            3412,
+            211,
+            483,
+            4524,
+            1259
+          ]
+        },
+        {
+          "query": "Give me a review of a movie from the collection The Fast and the Furious.",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}",
+            "GET /movie/{movie_id}/reviews"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/reviews",
+            "GET /search/movie",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 23981,
+          "chunk_tokens": [
+            1730,
+            770,
+            4324,
+            190,
+            876,
+            454,
+            4524,
+            3154,
+            3412,
+            4547
+          ]
+        },
+        {
+          "query": "When was the first movie of the collection Lord of the Rings released?",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 27412,
+          "chunk_tokens": [
+            3154,
+            4531,
+            876,
+            3412,
+            190,
+            4547,
+            1259,
+            595,
+            4324,
+            4524
+          ]
+        },
+        {
+          "query": "tell me the directors of the first season of House of Cards",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 46228,
+          "chunk_tokens": [
+            3505,
+            13308,
+            5336,
+            2428,
+            875,
+            8700,
+            1650,
+            194,
+            5199,
+            5033
+          ]
+        },
+        {
+          "query": "I want some tv shows that similar to House of Cards",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 39296,
+          "chunk_tokens": [
+            5042,
+            5033,
+            590,
+            194,
+            299,
+            875,
+            13308,
+            5251,
+            3505,
+            5199
+          ]
+        },
+        {
+          "query": "When did the most popular TV show currently on the air start?",
+          "solution": [
+            "GET /tv/on_the_air",
+            "GET /tv/{tv_id}"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 39936,
+          "chunk_tokens": [
+            875,
+            5251,
+            5199,
+            4776,
+            4963,
+            2992,
+            194,
+            2079,
+            299,
+            13308
+          ]
+        },
+        {
+          "query": "tell me a few more works directed by the director of Django Unchained",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}/movie_credits"
+          ],
+          "retrieved": [
+            "GET /artists/{id}/top-tracks",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/similar",
+            "GET /person/{person_id}/movie_credits",
+            "GET /recommendations",
+            "GET /search/movie"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 42167,
+          "chunk_tokens": [
+            4531,
+            454,
+            190,
+            4547,
+            876,
+            762,
+            483,
+            3412,
+            26654,
+            258
+          ]
+        },
+        {
+          "query": "tell me the cast of a TV show on the air",
+          "solution": [
+            "GET /tv/on_the_air",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 40576,
+          "chunk_tokens": [
+            4776,
+            875,
+            590,
+            5251,
+            2428,
+            5199,
+            13308,
+            194,
+            2992,
+            4963
+          ]
+        },
+        {
+          "query": "I need a review for Breaking Bad",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /genre/tv/list",
+            "GET /movie/latest",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /review/{review_id}",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 11271,
+          "chunk_tokens": [
+            770,
+            1730,
+            393,
+            5199,
+            454,
+            875,
+            876,
+            190,
+            194,
+            590
+          ]
+        },
+        {
+          "query": "I'm watching the tv series The Last Of Us and I need some more recommendations",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/reviews",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28184,
+          "chunk_tokens": [
+            5033,
+            454,
+            590,
+            5199,
+            875,
+            194,
+            770,
+            5251,
+            4776,
+            5042
+          ]
+        },
+        {
+          "query": "I'm watching a TV show called The Last Of Us and I need some more recommendations",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/reviews",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 23707,
+          "chunk_tokens": [
+            5033,
+            5199,
+            590,
+            454,
+            770,
+            194,
+            875,
+            5251,
+            299,
+            5042
+          ]
+        },
+        {
+          "query": "tell me the guest star from season 3, episode 24 of Friends",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "retrieved": [
+            "GET /me",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits",
+            "PUT /me/following"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 65596,
+          "chunk_tokens": [
+            8700,
+            1650,
+            5336,
+            26654,
+            15305,
+            2428,
+            1281,
+            3505,
+            178,
+            559
+          ]
+        },
+        {
+          "query": "Who is the lead actor in the most popular TV show?",
+          "solution": [
+            "GET /tv/popular",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "retrieved": [
+            "GET /person/popular",
+            "GET /person/{person_id}/tv_credits",
+            "GET /search/tv",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 61395,
+          "chunk_tokens": [
+            5251,
+            5199,
+            875,
+            15305,
+            590,
+            8700,
+            13308,
+            4776,
+            4963,
+            2428
+          ]
+        },
+        {
+          "query": "give me a keyword of the top-1 rated TV show",
+          "solution": [
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /movie/top_rated",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28820,
+          "chunk_tokens": [
+            5199,
+            299,
+            194,
+            5251,
+            590,
+            875,
+            4776,
+            5033,
+            2079,
+            4524
+          ]
+        },
+        {
+          "query": "give me a poster of 2 Broke Girls",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/images"
+          ],
+          "retrieved": [
+            "GET /collection/{collection_id}/images",
+            "GET /company/{company_id}/images",
+            "GET /credit/{credit_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /network/{network_id}/images",
+            "GET /person/{person_id}/images",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/images",
+            "GET /tv/{tv_id}/season/{season_number}/images",
+            "PUT /me/following"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 25132,
+          "chunk_tokens": [
+            503,
+            479,
+            595,
+            484,
+            413,
+            2060,
+            559,
+            522,
+            17089,
+            2428
+          ]
+        },
+        {
+          "query": "How many episodes does 2 Broke Girls have in total?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 40738,
+          "chunk_tokens": [
+            1650,
+            5336,
+            875,
+            3505,
+            2992,
+            13308,
+            194,
+            5251,
+            5199,
+            2428
+          ]
+        },
+        {
+          "query": "When was the company that produced The Big Bang Theory founded?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}",
+            "GET /company/{company_id}"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}",
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/company",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 22955,
+          "chunk_tokens": [
+            851,
+            5199,
+            875,
+            2428,
+            5251,
+            3154,
+            522,
+            294,
+            876,
+            3505
+          ]
+        },
+        {
+          "query": "When was the TV show The Big Bang Theory created?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}"
+          ],
+          "retrieved": [
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 47893,
+          "chunk_tokens": [
+            875,
+            5251,
+            5199,
+            3505,
+            2428,
+            299,
+            5336,
+            13308,
+            8700,
+            2992
+          ]
+        },
+        {
+          "query": "give me a keyword of the most popular TV show",
+          "solution": [
+            "GET /tv/popular",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /person/popular",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 39601,
+          "chunk_tokens": [
+            299,
+            5251,
+            5199,
+            194,
+            875,
+            590,
+            5033,
+            2079,
+            4776,
+            15305
+          ]
+        },
+        {
+          "query": "What did the third episode of the second season of Westworld talk about?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}"
+          ],
+          "retrieved": [
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 37704,
+          "chunk_tokens": [
+            299,
+            1650,
+            13308,
+            875,
+            2992,
+            3505,
+            5336,
+            5251,
+            2060,
+            2428
+          ]
+        },
+        {
+          "query": "Tell me the air date of the second season of Game of Thrones",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 33152,
+          "chunk_tokens": [
+            13308,
+            4776,
+            2992,
+            1650,
+            875,
+            3505,
+            4963,
+            194,
+            299,
+            590
+          ]
+        },
+        {
+          "query": "give me a poster of the third episode of Band of Brothers",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images"
+          ],
+          "retrieved": [
+            "GET /collection/{collection_id}/images",
+            "GET /movie/{movie_id}/images",
+            "GET /network/{network_id}/images",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 30321,
+          "chunk_tokens": [
+            5336,
+            484,
+            1650,
+            503,
+            595,
+            965,
+            2992,
+            2060,
+            2428,
+            13308
+          ]
+        },
+        {
+          "query": "What is the logo of the network that produced Game of Thrones?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}",
+            "GET /network/{network_id}/images"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}/images",
+            "GET /network/{network_id}/images",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 18963,
+          "chunk_tokens": [
+            484,
+            875,
+            479,
+            5251,
+            299,
+            2428,
+            2992,
+            3505,
+            2060,
+            590
+          ]
+        },
+        {
+          "query": "give me the homepage of the network that produced Game of Thrones",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}",
+            "GET /network/{network_id}"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /network/{network_id}",
+            "GET /network/{network_id}/images",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 21497,
+          "chunk_tokens": [
+            590,
+            875,
+            484,
+            223,
+            5251,
+            2079,
+            3505,
+            2992,
+            299,
+            5199
+          ]
+        },
+        {
+          "query": "give me a keyword of the most popular TV show currently",
+          "solution": [
+            "GET /tv/popular",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /movie/popular",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28620,
+          "chunk_tokens": [
+            5251,
+            299,
+            5199,
+            875,
+            194,
+            4776,
+            590,
+            5033,
+            2079,
+            4324
+          ]
+        },
+        {
+          "query": "Where is the headquarter of the company that produced currently the most popular TV show?",
+          "solution": [
+            "GET /tv/popular",
+            "GET /tv/{tv_id}",
+            "GET /company/{company_id}"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}",
+            "GET /discover/tv",
+            "GET /search/company",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 22642,
+          "chunk_tokens": [
+            875,
+            5251,
+            5199,
+            590,
+            851,
+            294,
+            2428,
+            4776,
+            2079,
+            299
+          ]
+        },
+        {
+          "query": "What is the genre of The Mandalorian?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /genre/tv/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 14921,
+          "chunk_tokens": [
+            190,
+            194,
+            483,
+            3412,
+            3154,
+            4547,
+            1259,
+            876,
+            595,
+            211
+          ]
+        },
+        {
+          "query": "When is the birthday of the lead actor of today's most trending TV show?",
+          "solution": [
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/{tv_id}/credits",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /person/popular",
+            "GET /person/{person_id}/movie_credits",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 82402,
+          "chunk_tokens": [
+            15305,
+            5251,
+            4350,
+            4963,
+            5199,
+            13308,
+            875,
+            3505,
+            2992,
+            26654
+          ]
+        },
+        {
+          "query": "What is the homepage of the network that produced today's most trending TV show?",
+          "solution": [
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/{tv_id}",
+            "GET /network/{network_id}"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /network/{network_id}/images",
+            "GET /search/tv",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 28866,
+          "chunk_tokens": [
+            5251,
+            875,
+            5199,
+            4963,
+            590,
+            4350,
+            2079,
+            4776,
+            484,
+            299
+          ]
+        },
+        {
+          "query": "give me a review of today's most trending TV show",
+          "solution": [
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /movie/popular",
+            "GET /search/tv",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 28595,
+          "chunk_tokens": [
+            5251,
+            770,
+            4350,
+            875,
+            5199,
+            194,
+            4963,
+            590,
+            4324,
+            2079
+          ]
+        },
+        {
+          "query": "I prefer a TV show that similar to today's most trending TV show",
+          "solution": [
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/similar"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 33576,
+          "chunk_tokens": [
+            5251,
+            875,
+            4350,
+            4963,
+            5199,
+            590,
+            194,
+            5042,
+            5033,
+            2079
+          ]
+        },
+        {
+          "query": "I need a poster of today's most trending TV show",
+          "solution": [
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/{tv_id}/images"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 25860,
+          "chunk_tokens": [
+            5251,
+            4350,
+            875,
+            4963,
+            2060,
+            5199,
+            590,
+            299,
+            2079,
+            194
+          ]
+        },
+        {
+          "query": "Who has worked with Jeremy Clarkson in his most popular TV show?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /person/popular",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 48977,
+          "chunk_tokens": [
+            875,
+            5251,
+            5199,
+            8700,
+            2428,
+            299,
+            3505,
+            15305,
+            5336,
+            2079
+          ]
+        },
+        {
+          "query": "What does the lead actor of the first episode of second season of Black Mirror look like?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/credits",
+            "GET /person/{person_id}/images"
+          ],
+          "retrieved": [
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 70279,
+          "chunk_tokens": [
+            875,
+            8700,
+            13308,
+            1650,
+            5199,
+            26654,
+            2060,
+            3505,
+            2992,
+            5336
+          ]
+        },
+        {
+          "query": "When is the lead actor of The Mandalorian born?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/credits",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 73261,
+          "chunk_tokens": [
+            26654,
+            3154,
+            1281,
+            8700,
+            522,
+            15305,
+            876,
+            2428,
+            875,
+            13466
+          ]
+        },
+        {
+          "query": "Who is the lead actor of today's most popular TV show?",
+          "solution": [
+            "GET /tv/popular",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /movie/popular",
+            "GET /person/popular",
+            "GET /search/tv",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/airing_today",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 47712,
+          "chunk_tokens": [
+            5251,
+            15305,
+            5199,
+            875,
+            4963,
+            590,
+            4324,
+            4776,
+            4350,
+            2079
+          ]
+        },
+        {
+          "query": "give me a photo of the lead actor of the most popular TV show of this week",
+          "solution": [
+            "GET /tv/popular",
+            "GET /tv/{tv_id}/credits",
+            "GET /person/{person_id}/images"
+          ],
+          "retrieved": [
+            "GET /person/popular",
+            "GET /person/{person_id}/images",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/images",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 54504,
+          "chunk_tokens": [
+            5251,
+            15305,
+            875,
+            2060,
+            5199,
+            8700,
+            965,
+            2428,
+            413,
+            13308
+          ]
+        },
+        {
+          "query": "give me some reviews of Cate Blanchett's latest TV show",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /movie/{movie_id}/reviews",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/reviews"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 26206,
+          "chunk_tokens": [
+            770,
+            875,
+            5199,
+            5033,
+            5251,
+            1730,
+            2079,
+            299,
+            4776,
+            194
+          ]
+        },
+        {
+          "query": "What is David Schwimmer's most popular TV show?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/tv_credits"
+          ],
+          "retrieved": [
+            "GET /discover/tv",
+            "GET /genre/tv/list",
+            "GET /movie/popular",
+            "GET /person/popular",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/recommendations"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 43626,
+          "chunk_tokens": [
+            5251,
+            5199,
+            875,
+            15305,
+            5033,
+            4324,
+            590,
+            194,
+            2079,
+            4776
+          ]
+        },
+        {
+          "query": "Who directed the third episode of the second season of Black Mirror?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "retrieved": [
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 48769,
+          "chunk_tokens": [
+            5336,
+            875,
+            8700,
+            3505,
+            13308,
+            5199,
+            1650,
+            2992,
+            4776,
+            2428
+          ]
+        },
+        {
+          "query": "give me some movies that Christopher Nolan known for",
+          "solution": [
+            "GET /search/person"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/similar",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 49995,
+          "chunk_tokens": [
+            190,
+            454,
+            4324,
+            3412,
+            876,
+            4531,
+            483,
+            26654,
+            4524,
+            4547
+          ]
+        },
+        {
+          "query": "Avatar versus Avatar: The Way of Water, which has a higher rating",
+          "solution": [
+            "GET /search/movie"
+          ],
+          "retrieved": [
+            "GET /discover/movie",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/reviews",
+            "GET /movie/{movie_id}/similar",
+            "GET /tv/top_rated"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 30928,
+          "chunk_tokens": [
+            483,
+            876,
+            5694,
+            1730,
+            4524,
+            190,
+            4531,
+            5199,
+            3154,
+            4547
+          ]
+        },
+        {
+          "query": "Show me some English movies rating no less than 7.0 and no earlier than 2021",
+          "solution": [
+            "GET /discover/movie"
+          ],
+          "retrieved": [
+            "GET /discover/movie",
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "token": 31706,
+          "chunk_tokens": [
+            4531,
+            4524,
+            3154,
+            4547,
+            190,
+            876,
+            4324,
+            5694,
+            3412,
+            454
+          ]
+        },
+        {
+          "query": "What is the genre of the movie Lord of the Ring?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /genre/tv/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /movie/{movie_id}/similar",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 14780,
+          "chunk_tokens": [
+            190,
+            483,
+            3412,
+            194,
+            876,
+            1259,
+            3154,
+            454,
+            211,
+            4547
+          ]
+        },
+        {
+          "query": "What is the birthday of the most popular person right now?",
+          "solution": [
+            "GET /person/popular",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /artists/{id}/top-tracks",
+            "GET /me/top/{type}",
+            "GET /movie/popular",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "PUT /me/following"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 37815,
+          "chunk_tokens": [
+            15305,
+            1281,
+            4324,
+            413,
+            5251,
+            258,
+            559,
+            5199,
+            4350,
+            875
+          ]
+        },
+        {
+          "query": "give me a poster of the second season of Big Bang Theory",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "retrieved": [
+            "GET /network/{network_id}/images",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/popular",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 31152,
+          "chunk_tokens": [
+            3505,
+            2060,
+            5336,
+            875,
+            299,
+            2992,
+            5251,
+            1650,
+            8700,
+            484
+          ]
+        },
+        {
+          "query": "What is the name of the third episod of the second season of Mandalorian?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}"
+          ],
+          "retrieved": [
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /tv/latest",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/keywords",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 38094,
+          "chunk_tokens": [
+            299,
+            1650,
+            13308,
+            5336,
+            2992,
+            3154,
+            3505,
+            2428,
+            4547,
+            875
+          ]
+        },
+        {
+          "query": "When is the bitrhday of the lead actor of the movie The Shawshank Redemptionn?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "token": 75748,
+          "chunk_tokens": [
+            26654,
+            3154,
+            1281,
+            15305,
+            4531,
+            1259,
+            522,
+            13466,
+            8700,
+            876
+          ]
+        },
+        {
+          "query": "When is the birthday of the director of the movie The Shawshank Redemption?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 56048,
+          "chunk_tokens": [
+            3154,
+            26654,
+            4531,
+            1281,
+            876,
+            1259,
+            4547,
+            8700,
+            522,
+            4524
+          ]
+        },
+        {
+          "query": "Where is the headquarter of the company that created the movie The Shawshank Redemption?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}",
+            "GET /company/{company_id}"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/company",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 32601,
+          "chunk_tokens": [
+            294,
+            876,
+            851,
+            1259,
+            4531,
+            3154,
+            3412,
+            4547,
+            13466,
+            211
+          ]
+        },
+        {
+          "query": "Where is the headquarter of the company that created the collection Star Wars?",
+          "solution": [
+            "GET /search/collection",
+            "GET /collection/{collection_id}",
+            "GET /company/{company_id}"
+          ],
+          "retrieved": [
+            "GET /collection/{collection_id}",
+            "GET /company/{company_id}",
+            "GET /company/{company_id}/images",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/collection",
+            "GET /search/company",
+            "GET /tracks/{id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.3,
+          "token": 16201,
+          "chunk_tokens": [
+            294,
+            851,
+            409,
+            758,
+            876,
+            3154,
+            479,
+            302,
+            4547,
+            4531
+          ]
+        },
+        {
+          "query": "Who has an earlier release date, The Double Life of Veronique or Mulholland Drive?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}"
+          ],
+          "retrieved": [
+            "GET /browse/new-releases",
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/latest"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 50190,
+          "chunk_tokens": [
+            3154,
+            876,
+            26654,
+            4531,
+            4547,
+            522,
+            4324,
+            357,
+            4350,
+            875
+          ]
+        },
+        {
+          "query": "Is the director of Twin Peaks Season 1 and Mulholland Drive the same person?",
+          "solution": [
+            "GET /search/tv",
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /search/movie",
+            "GET /tv/latest",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 56444,
+          "chunk_tokens": [
+            26654,
+            8700,
+            875,
+            876,
+            4531,
+            3505,
+            3154,
+            190,
+            3412,
+            4547
+          ]
+        },
+        {
+          "query": "Where was the director of Mulholland Drive born?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /recommendations",
+            "GET /search/movie"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "token": 54417,
+          "chunk_tokens": [
+            26654,
+            8700,
+            3154,
+            762,
+            4531,
+            3412,
+            522,
+            876,
+            4547,
+            1259
+          ]
+        },
+        {
+          "query": "Is Mulholland Drive in the Top-10 rated list of the TMDB?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/top_rated"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/{movie_id}/recommendations",
+            "GET /movie/{movie_id}/reviews",
+            "GET /movie/{movie_id}/similar",
+            "GET /trending/{media_type}/{time_window}",
+            "GET /tv/popular",
+            "GET /tv/top_rated"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 27381,
+          "chunk_tokens": [
+            4524,
+            5199,
+            4324,
+            190,
+            5251,
+            454,
+            1730,
+            876,
+            4350,
+            483
+          ]
+        },
+        {
+          "query": "Who directed more movies, Akira Kurosawa or Spielberg?",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/similar",
+            "GET /person/{person_id}/movie_credits",
+            "GET /recommendations",
+            "GET /search/movie"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 55132,
+          "chunk_tokens": [
+            876,
+            26654,
+            190,
+            483,
+            13466,
+            3412,
+            211,
+            4531,
+            4547,
+            762
+          ]
+        },
+        {
+          "query": "What TV series has the director of Mulholland Drive directed?",
+          "solution": [
+            "GET /search/movie",
+            "GET /person/{person_id}/tv_credits"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /genre/tv/list",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits",
+            "GET /tv/{tv_id}/recommendations",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 45100,
+          "chunk_tokens": [
+            8700,
+            3505,
+            2428,
+            5336,
+            875,
+            5199,
+            522,
+            5033,
+            13308,
+            194
+          ]
+        },
+        {
+          "query": "Tell me about actor Scarlett Johansson's birthday",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/now_playing",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/{tv_id}/season/{season_number}",
+            "GET /tv/{tv_id}/season/{season_number}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 81507,
+          "chunk_tokens": [
+            26654,
+            3154,
+            15305,
+            8700,
+            522,
+            1281,
+            4531,
+            4547,
+            13308,
+            3505
+          ]
+        },
+        {
+          "query": "How many seasons of Sword Art Online are there?",
+          "solution": [
+            "GET /search/tv",
+            "GET /tv/{tv_id}"
+          ],
+          "retrieved": [
+            "GET /genre/tv/list",
+            "GET /search/tv",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/popular",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}",
+            "GET /tv/{tv_id}/season/{season_number}/credits",
+            "GET /tv/{tv_id}/season/{season_number}/episode/{episode_number}",
+            "GET /tv/{tv_id}/season/{season_number}/images"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 27092,
+          "chunk_tokens": [
+            3505,
+            4776,
+            194,
+            875,
+            2060,
+            5251,
+            2992,
+            590,
+            1650,
+            5199
+          ]
+        },
+        {
+          "query": "Are Yui Aragaki and Gen Hoshino co-starring in We Married as Job?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/{movie_id}/credits",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /tv/latest",
+            "GET /tv/on_the_air",
+            "GET /tv/top_rated",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "recall": 0.5,
+          "precision": 0.1,
+          "token": 60624,
+          "chunk_tokens": [
+            2428,
+            876,
+            522,
+            26654,
+            4547,
+            5199,
+            875,
+            13466,
+            4776,
+            1281
+          ]
+        },
+        {
+          "query": "Who is older, by how many years, the director of film Barbie or the lead actor of television DEATH NOTE?",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/credits",
+            "GET /search/tv",
+            "GET /tv/{tv_id}/credits"
+          ],
+          "retrieved": [
+            "GET /credit/{credit_id}",
+            "GET /movie/latest",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/popular",
+            "GET /person/{person_id}",
+            "GET /person/{person_id}/movie_credits",
+            "GET /person/{person_id}/tv_credits",
+            "GET /tv/latest"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 66422,
+          "chunk_tokens": [
+            26654,
+            8700,
+            876,
+            1281,
+            522,
+            875,
+            4531,
+            4524,
+            3154,
+            15305
+          ]
+        },
+        {
+          "query": "Tell me about Katherine LaNasa's latest movie appearance.",
+          "solution": [
+            "GET /search/person",
+            "GET /person/{person_id}/movie_credits"
+          ],
+          "retrieved": [
+            "GET /genre/movie/list",
+            "GET /movie/latest",
+            "GET /movie/now_playing",
+            "GET /movie/popular",
+            "GET /movie/top_rated",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /search/movie"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 27028,
+          "chunk_tokens": [
+            876,
+            4531,
+            3154,
+            4547,
+            190,
+            3412,
+            211,
+            1259,
+            4524,
+            4324
+          ]
+        },
+        {
+          "query": "Give me one cover image of the movie Oppenheimer.",
+          "solution": [
+            "GET /search/movie",
+            "GET /movie/{movie_id}/images"
+          ],
+          "retrieved": [
+            "GET /company/{company_id}/images",
+            "GET /movie/latest",
+            "GET /movie/upcoming",
+            "GET /movie/{movie_id}",
+            "GET /movie/{movie_id}/credits",
+            "GET /movie/{movie_id}/images",
+            "GET /movie/{movie_id}/keywords",
+            "GET /movie/{movie_id}/release_dates",
+            "GET /person/{person_id}/movie_credits",
+            "GET /search/movie"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "token": 54637,
+          "chunk_tokens": [
+            595,
+            211,
+            1259,
+            479,
+            876,
+            3412,
+            4531,
+            13466,
+            3154,
+            26654
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Python environments and generated caches
+.venv/
+venv/
+/source/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/data/cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

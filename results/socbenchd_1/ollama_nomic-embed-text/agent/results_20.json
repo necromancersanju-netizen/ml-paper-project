@@ -1,0 +1,369 @@
+{
+  "name": "socbenchd_1",
+  "results": [
+    {
+      "name": "energy",
+      "measurements": {
+        "recall": 0.7446808510638298,
+        "precision": 0.19230769230769232,
+        "f1": 0.3056768558951965,
+        "token": {
+          "prompt": 1933.1,
+          "completion": 203.2,
+          "total": 2136.3
+        }
+      },
+      "entries": [
+        {
+          "query": "Retrieve the status and performance metrics of all monitored energy equipment, access active alerts for any system performance issues, analyze the impact of weather conditions on electricity demand between specific dates, configure new alert thresholds for unusual energy generation patterns in specific sectors, and submit the integration status of renewable energy sources such as solar or wind into the energy grid.",
+          "solution": [
+            "POST /renewable/integration/status",
+            "POST /alert-settings",
+            "GET /weather-impact-analysis",
+            "GET /alerts",
+            "GET /equipment-status"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "POST /recommendation-report",
+            "GET /generation/wind",
+            "POST /alerts/configuration",
+            "GET /resources/list",
+            "POST /smart-meters/data",
+            "GET /weather-impact-analysis"
+          ],
+          "recall": 0.2,
+          "precision": 0.125,
+          "response": "\"POST /resources/status \nPOST /alerts/configuration \nGET /weather-impact-analysis \nPOST /optimize-usage \nGET /energy-patterns \nGET /generation/wind \nPOST /recommendation-report \nGET /resources/list \nPOST /smart-meters/data\"",
+          "prompt_tokens": 2043,
+          "completion_tokens": 149
+        },
+        {
+          "query": "Submit data from smart meters installed in the facility to monitor energy usage trends, retrieve predictive maintenance analysis summaries for identifying potential issues or inefficiencies, access carbon emissions data specific to the industry to compare with targeted goals, check the operational status of monitored resources within the facility for any performance issues, and provide feedback on inaccuracies or improvements for a previously generated environmental report.",
+          "solution": [
+            "POST /smart-meters/data",
+            "GET /prediction-summary",
+            "GET /carbon-emissions",
+            "GET /resources/status",
+            "POST /report-feedback"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "GET /sector-trends",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /generation/wind",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "PUT /resources/maintenance",
+            "POST /electricity-demand/prediction",
+            "GET /real-time-data",
+            "POST /smart-meters/data",
+            "POST /renewable/integration/status",
+            "GET /carbon-emissions",
+            "GET /energy-usage",
+            "POST /report-feedback",
+            "POST /sensor-data"
+          ],
+          "recall": 0.8,
+          "precision": 0.2,
+          "response": "GET /forecast-usage\nPOST /smart-meters/data\nGET /equipment-monitoring\nPUT /update-data\nGET /sector-trends\nGET /energy-patterns\nPOST /optimize-usage\nGET /energy-usage\nGET /resources/status\nGET /real-time-data\nGET /carbon-emissions\nPOST /sensor-data\nPOST /alert-settings\nGET /generation/forecast\nPOST /electricity-demand/prediction\nPUT /resources/maintenance\nPOST /renewable/integration/status\nPOST /recommendation-report\nGET /generation/wind\nPOST /report-feedback",
+          "prompt_tokens": 1949,
+          "completion_tokens": 210
+        },
+        {
+          "query": "Assess the energy efficiency of specific industrial equipment by retrieving detailed energy consumption patterns, calibrating sensors for accurate data collection, collecting real-time energy data, predicting future electricity demand using historical trends, uploading smart meter data for enhanced monitoring, configuring alerts for abnormal energy usage scenarios, and generating a monthly energy performance report for comprehensive insights.",
+          "solution": [
+            "POST /equipment-efficiency-check",
+            "PUT /sensors/calibration",
+            "GET /real-time-data",
+            "GET /energy-patterns",
+            "POST /electricity-demand/prediction",
+            "POST /smart-meters/data",
+            "POST /alerts/configuration",
+            "GET /reports/monthly"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /cost-analysis",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "GET /sector-trends",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /generation/solar",
+            "GET /generation/wind",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "PUT /resources/maintenance",
+            "GET /electricity-demand",
+            "POST /electricity-demand/prediction",
+            "GET /real-time-data",
+            "POST /smart-meters/data",
+            "GET /energy-usage",
+            "POST /equipment-efficiency-check"
+          ],
+          "recall": 0.625,
+          "precision": 0.25,
+          "response": "[\"GET /energy-patterns\", \"GET /energy-usage\", \"GET /forecast-usage\", \"POST /optimize-usage\", \"GET /equipment-monitoring\", \"GET /real-time-data\", \"POST /electricity-demand/prediction\", \"POST /alert-settings\", \"PUT /update-data\", \"GET /generation/forecast\", \"POST /equipment-efficiency-check\", \"GET /generation/solar\", \"GET /sector-trends\", \"POST /recommendation-report\", \"POST /smart-meters/data\", \"GET /resources/status\", \"GET /generation/wind\", \"GET /cost-analysis\", \"PUT /resources/maintenance\", \"GET /electricity-demand\"]",
+          "prompt_tokens": 1934,
+          "completion_tokens": 224
+        },
+        {
+          "query": "Evaluate and plan a maintenance schedule for all facilities, analyze the energy efficiency of industrial equipment by submitting relevant usage details, and provide feedback on the accuracy of generated maintenance reports or suggest improvements where applicable.",
+          "solution": [
+            "GET /maintenance-schedule",
+            "POST /equipment-efficiency-check",
+            "POST /report-feedback"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /cost-analysis",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "GET /sector-trends",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /resources/status",
+            "POST /alerts/configuration",
+            "GET /resources/list",
+            "POST /carbon-reduction-plan",
+            "GET /energy-usage",
+            "POST /equipment-efficiency-check",
+            "GET /maintenance-schedule",
+            "POST /incident-report",
+            "PUT /maintenance-schedule/{id}",
+            "GET /equipment-status"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.10526315789473684,
+          "response": "GET /maintenance-schedule\nGET /equipment-monitoring\nPOST /optimize-usage\nGET /energy-usage\nPOST /equipment-efficiency-check\nGET /forecast-usage\nPUT /update-data\nGET /energy-patterns\nGET /resources/status\nPOST /recommendation-report\nPOST /alert-settings\nPUT /maintenance-schedule/{id}\nGET /equipment-status\nPOST /carbon-reduction-plan\nGET /resources/list\nGET /sector-trends\nPOST /alerts/configuration\nGET /cost-analysis\nPOST /incident-report",
+          "prompt_tokens": 1831,
+          "completion_tokens": 164
+        },
+        {
+          "query": "Analyze the financial incentives available for a specific industry, download a daily energy report for operational insights, evaluate how weather conditions impacted energy demand within a selected date range, submit recent sensor data for precise monitoring, and retrieve the current grid balance status to assess stability in real-time.",
+          "solution": [
+            "GET /grid/balance/status",
+            "GET /reports/daily",
+            "GET /financial-incentives",
+            "GET /weather-impact-analysis",
+            "POST /sensor-data"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /cost-analysis",
+            "GET /equipment-monitoring",
+            "GET /sector-trends",
+            "GET /generation/solar",
+            "GET /generation/wind",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "GET /reports/daily",
+            "GET /resources/list",
+            "GET /grid/balance/status",
+            "GET /weather-impact-analysis",
+            "GET /energy-usage",
+            "GET /financial-incentives"
+          ],
+          "recall": 0.8,
+          "precision": 0.26666666666666666,
+          "response": "GET /financial-incentives\nGET /financial-incentives/{industry_id}\nGET /renewable/integration/status\nGET /sector-trends\nGET /sector-trends/{industry_id}\nGET /generation/forecast\nGET /generation/forecast/{sector_id}\nGET /generation/solar\nGET /generation/solar/{region_id}\nGET /generation/wind\nGET /generation/wind/{region_id}\nGET /resources/status\nGET /resources/status/{resource_id}\nGET /resources/list\nGET /cost-analysis\nGET /cost-analysis/{industry_id}\nGET /equipment-monitoring\nGET /equipment-monitoring/{resource_id}\nGET /energy-patterns\nGET /energy-patterns/{industry_id}\nGET /weather-impact-analysis\nGET /weather-impact-analysis/{date_range}\nGET /reports/daily\nGET /reports/daily/{sector_id}\nGET /optimize-usage\nPOST /optimize-usage\nGET /energy-usage\nGET /energy-usage/{industry_id}\nGET /grid/balance/status\nGET /grid/balance/status/{sector_id}\nPOST /data\nGET /weather\nGET /energy-demand/prediction\nGET /energy-demand/prediction/{sector_id}\nGET /update-data\nPOST /update-data\nGET /sector-trends/{industry_id}",
+          "prompt_tokens": 1980,
+          "completion_tokens": 337
+        },
+        {
+          "query": "Optimize energy usage in a manufacturing facility by submitting historical energy consumption patterns for analysis, forecast future energy requirements for the manufacturing sector, configure alerts for exceeding predefined energy usage thresholds via email, and enroll the facility's staff in a training program focused on sustainable energy practices.",
+          "solution": [
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "POST /alerts/configuration",
+            "POST /team-training"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "GET /sector-trends",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /generation/solar",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "POST /alerts/configuration",
+            "PUT /resources/maintenance",
+            "POST /electricity-demand/prediction",
+            "GET /real-time-data",
+            "POST /alerts/configure",
+            "POST /renewable/integration/status",
+            "POST /carbon-reduction-plan",
+            "GET /energy-usage",
+            "POST /team-training"
+          ],
+          "recall": 1.0,
+          "precision": 0.2,
+          "response": "[\"POST /optimize-usage\", \"POST /alert-settings\", \"GET /energy-patterns\", \"GET /forecast-usage\", \"GET /energy-usage\", \"POST /alerts/configuration\", \"POST /alerts/configure\", \"PUT /resources/maintenance\", \"PUT /update-data\", \"POST /recommendation-report\", \"GET /equipment-monitoring\", \"POST /electricity-demand/prediction\", \"GET /resources/status\", \"POST /renewable/integration/status\", \"GET /generation/forecast\", \"GET /real-time-data\", \"POST /team-training\", \"POST /carbon-reduction-plan\", \"GET /sector-trends\", \"GET /generation/solar\"]",
+          "prompt_tokens": 1895,
+          "completion_tokens": 196
+        },
+        {
+          "query": "Monitor the performance and operational status of all energy equipment within the facility and evaluate the grid's current balance to ensure system stability and identify potential issues.",
+          "solution": [
+            "GET /equipment-monitoring",
+            "GET /grid/balance/status"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /generation/solar",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "POST /alerts/configuration",
+            "PUT /resources/maintenance",
+            "GET /resources/list",
+            "GET /real-time-data",
+            "GET /grid/balance/status",
+            "POST /alerts/configure",
+            "POST /renewable/integration/status",
+            "GET /energy-usage",
+            "POST /equipment-efficiency-check",
+            "GET /equipment-status"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "response": "[\"GET /equipment-monitoring\", \"GET /resources/status\", \"GET /equipment-status\", \"PUT /resources/maintenance\", \"POST /renewable/integration/status\", \"GET /real-time-data\", \"GET /resources/list\", \"GET /energy-usage\", \"GET /forecast-usage\", \"GET /energy-patterns\", \"GET /grid/balance/status\", \"POST /equipment-efficiency-check\", \"POST /alerts/configuration\", \"PUT /update-data\", \"POST /optimize-usage\", \"GET /generation/solar\", \"POST /alert-settings\", \"POST /alerts/configure\", \"POST /recommendation-report\", \"GET /generation/forecast\"]",
+          "prompt_tokens": 1839,
+          "completion_tokens": 173
+        },
+        {
+          "query": "Ensure compliance with energy usage policies by deleting outdated alert configurations for a set threshold and uploading recent data from smart meters to better monitor and optimize energy consumption.",
+          "solution": [
+            "DELETE /alert-settings/{id}",
+            "POST /smart-meters/data"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "PUT /update-data",
+            "DELETE /alert-settings/{id}",
+            "POST /recommendation-report",
+            "GET /generation/solar",
+            "GET /generation/forecast",
+            "POST /alerts/configuration",
+            "PUT /resources/maintenance",
+            "DELETE /alerts",
+            "POST /electricity-demand/prediction",
+            "GET /real-time-data",
+            "POST /smart-meters/data",
+            "POST /alerts/configure",
+            "POST /renewable/integration/status",
+            "GET /energy-usage",
+            "POST /sensor-data"
+          ],
+          "recall": 1.0,
+          "precision": 0.1,
+          "response": "[\"POST /alert-settings\", \"POST /alerts/configuration\", \"POST /optimize-usage\", \"POST /alerts/configure\", \"POST /smart-meters/data\", \"PUT /update-data\", \"GET /forecast-usage\", \"DELETE /alert-settings/{id}\", \"GET /energy-patterns\", \"GET /equipment-monitoring\", \"POST /electricity-demand/prediction\", \"PUT /resources/maintenance\", \"GET /real-time-data\", \"GET /energy-usage\", \"DELETE /alerts\", \"POST /sensor-data\", \"POST /renewable/integration/status\", \"GET /generation/solar\", \"POST /recommendation-report\", \"GET /generation/forecast\"]",
+          "prompt_tokens": 1861,
+          "completion_tokens": 189
+        },
+        {
+          "query": "Optimize the facility's energy consumption by analyzing past electricity demand for trend identification, reviewing the overall maintenance schedule to ensure operational efficiency, and assessing the cost analysis breakdown to identify areas of potential savings. Additionally, submit the integration status of renewable energy sources, update the current energy usage database with the latest available data, and evaluate the grid's balance to ensure real-time stability. Retrieve real-time wind energy generation data for supplementary insights and configure alerts to track and respond to unusual energy usage or thresholds effectively.",
+          "solution": [
+            "GET /electricity-demand",
+            "GET /maintenance-schedule",
+            "GET /cost-analysis",
+            "POST /renewable/integration/status",
+            "PUT /update-data",
+            "GET /grid/balance/status",
+            "GET /generation/wind",
+            "POST /alert-settings"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /cost-analysis",
+            "GET /equipment-monitoring",
+            "POST /alert-settings",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /generation/solar",
+            "GET /generation/wind",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "PUT /resources/maintenance",
+            "GET /resources/list",
+            "POST /electricity-demand/prediction",
+            "GET /real-time-data",
+            "POST /alerts/configure",
+            "POST /renewable/integration/status",
+            "GET /energy-usage",
+            "GET /maintenance-schedule"
+          ],
+          "recall": 0.75,
+          "precision": 0.3,
+          "response": "[\"POST /optimize-usage\", \"GET /energy-usage\", \"GET /forecast-usage\", \"POST /renewable/integration/status\", \"PUT /update-data\", \"GET /real-time-data\", \"GET /resources/status\", \"PUT /resources/maintenance\", \"GET /generation/wind\", \"GET /generation/forecast\", \"GET /cost-analysis\", \"POST /recommendation-report\", \"GET /generation/solar\", \"GET /energy-patterns\", \"GET /equipment-monitoring\", \"POST /electricity-demand/prediction\", \"GET /maintenance-schedule\", \"POST /alert-settings\", \"GET /resources/list\", \"POST /alerts/configure\"]",
+          "prompt_tokens": 2067,
+          "completion_tokens": 208
+        },
+        {
+          "query": "Create a comprehensive analysis combining future energy generation forecasts, energy usage predictions for specific sectors, and wind energy generation data. Incorporate renewable offset project submissions and review the list of all monitored resources to ensure alignment with the predicted energy requirements.",
+          "solution": [
+            "GET /generation/forecast",
+            "GET /forecast-usage",
+            "GET /resources/list",
+            "GET /generation/wind",
+            "POST /offset-projects"
+          ],
+          "retrieved": [
+            "GET /energy-patterns",
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "GET /cost-analysis",
+            "GET /sector-trends",
+            "PUT /update-data",
+            "POST /recommendation-report",
+            "GET /generation/solar",
+            "GET /generation/wind",
+            "GET /generation/forecast",
+            "GET /resources/status",
+            "GET /reports/daily",
+            "GET /statistics/comparative",
+            "GET /resources/list",
+            "POST /electricity-demand/prediction",
+            "GET /real-time-data",
+            "GET /weather-impact-analysis",
+            "POST /renewable/integration/status",
+            "POST /offset-projects",
+            "GET /energy-usage"
+          ],
+          "recall": 1.0,
+          "precision": 0.25,
+          "response": "GET /generation/forecast\nGET /energy-patterns\nGET /forecast-usage\nGET /statistics/comparative\nGET /generation/wind\nPOST /renewable/integration/status\nPOST /electricity-demand/prediction\nGET /energy-usage\nGET /generation/solar\nGET /reports/daily\nGET /weather-impact-analysis\nPOST /optimize-usage\nGET /resources/list\nGET /sector-trends\nGET /resources/status\nPUT /update-data\nGET /real-time-data\nGET /cost-analysis\nPOST /offset-projects\nPOST /recommendation-report",
+          "prompt_tokens": 1932,
+          "completion_tokens": 182
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3066 @@
+{
+  "name": "socbenchd_1",
+  "results": [
+    {
+      "name": "energy",
+      "measurements": {
+        "recall": 0.3829787234042553,
+        "precision": 0.36,
+        "f1": 0.37113402061855666,
+        "token": 910.2
+      },
+      "entries": [
+        {
+          "query": "Retrieve the status and performance metrics of all monitored energy equipment, access active alerts for any system performance issues, analyze the impact of weather conditions on electricity demand between specific dates, configure new alert thresholds for unusual energy generation patterns in specific sectors, and submit the integration status of renewable energy sources such as solar or wind into the energy grid.",
+          "solution": [
+            "POST /renewable/integration/status",
+            "POST /alert-settings",
+            "GET /weather-impact-analysis",
+            "GET /alerts",
+            "GET /equipment-status"
+          ],
+          "retrieved": [
+            "GET /alerts",
+            "GET /resources/list",
+            "GET /weather-impact-analysis",
+            "POST /alert-settings",
+            "POST /alerts/configure"
+          ],
+          "recall": 0.6,
+          "precision": 0.6,
+          "token": 1037,
+          "chunk_tokens": [
+            240,
+            123,
+            224,
+            259,
+            191
+          ]
+        },
+        {
+          "query": "Submit data from smart meters installed in the facility to monitor energy usage trends, retrieve predictive maintenance analysis summaries for identifying potential issues or inefficiencies, access carbon emissions data specific to the industry to compare with targeted goals, check the operational status of monitored resources within the facility for any performance issues, and provide feedback on inaccuracies or improvements for a previously generated environmental report.",
+          "solution": [
+            "POST /smart-meters/data",
+            "GET /prediction-summary",
+            "GET /carbon-emissions",
+            "GET /resources/status",
+            "POST /report-feedback"
+          ],
+          "retrieved": [
+            "GET /energy-usage",
+            "GET /resources/list",
+            "POST /alerts/configure",
+            "POST /smart-meters/data",
+            "PUT /update-data"
+          ],
+          "recall": 0.2,
+          "precision": 0.2,
+          "token": 957,
+          "chunk_tokens": [
+            203,
+            123,
+            240,
+            193,
+            198
+          ]
+        },
+        {
+          "query": "Assess the energy efficiency of specific industrial equipment by retrieving detailed energy consumption patterns, calibrating sensors for accurate data collection, collecting real-time energy data, predicting future electricity demand using historical trends, uploading smart meter data for enhanced monitoring, configuring alerts for abnormal energy usage scenarios, and generating a monthly energy performance report for comprehensive insights.",
+          "solution": [
+            "POST /equipment-efficiency-check",
+            "PUT /sensors/calibration",
+            "GET /real-time-data",
+            "GET /energy-patterns",
+            "POST /electricity-demand/prediction",
+            "POST /smart-meters/data",
+            "POST /alerts/configuration",
+            "GET /reports/monthly"
+          ],
+          "retrieved": [
+            "GET /energy-usage",
+            "GET /forecast-usage",
+            "GET /real-time-data",
+            "GET /sector-trends",
+            "PUT /update-data"
+          ],
+          "recall": 0.125,
+          "precision": 0.2,
+          "token": 892,
+          "chunk_tokens": [
+            198,
+            193,
+            140,
+            232,
+            129
+          ]
+        },
+        {
+          "query": "Evaluate and plan a maintenance schedule for all facilities, analyze the energy efficiency of industrial equipment by submitting relevant usage details, and provide feedback on the accuracy of generated maintenance reports or suggest improvements where applicable.",
+          "solution": [
+            "GET /maintenance-schedule",
+            "POST /equipment-efficiency-check",
+            "POST /report-feedback"
+          ],
+          "retrieved": [
+            "GET /energy-usage",
+            "GET /maintenance-schedule",
+            "GET /sector-trends",
+            "POST /incident-report",
+            "PUT /resources/maintenance"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "token": 912,
+          "chunk_tokens": [
+            222,
+            198,
+            118,
+            140,
+            234
+          ]
+        },
+        {
+          "query": "Analyze the financial incentives available for a specific industry, download a daily energy report for operational insights, evaluate how weather conditions impacted energy demand within a selected date range, submit recent sensor data for precise monitoring, and retrieve the current grid balance status to assess stability in real-time.",
+          "solution": [
+            "GET /grid/balance/status",
+            "GET /reports/daily",
+            "GET /financial-incentives",
+            "GET /weather-impact-analysis",
+            "POST /sensor-data"
+          ],
+          "retrieved": [
+            "GET /grid/balance/status",
+            "GET /real-time-data",
+            "GET /resources/list",
+            "GET /weather-impact-analysis",
+            "POST /alerts/configure"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 888,
+          "chunk_tokens": [
+            259,
+            240,
+            129,
+            123,
+            137
+          ]
+        },
+        {
+          "query": "Optimize energy usage in a manufacturing facility by submitting historical energy consumption patterns for analysis, forecast future energy requirements for the manufacturing sector, configure alerts for exceeding predefined energy usage thresholds via email, and enroll the facility's staff in a training program focused on sustainable energy practices.",
+          "solution": [
+            "POST /optimize-usage",
+            "GET /forecast-usage",
+            "POST /alerts/configuration",
+            "POST /team-training"
+          ],
+          "retrieved": [
+            "GET /energy-usage",
+            "GET /sector-trends",
+            "POST /alert-settings",
+            "POST /optimize-usage",
+            "POST /team-training"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 926,
+          "chunk_tokens": [
+            224,
+            140,
+            218,
+            198,
+            146
+          ]
+        },
+        {
+          "query": "Monitor the performance and operational status of all energy equipment within the facility and evaluate the grid's current balance to ensure system stability and identify potential issues.",
+          "solution": [
+            "GET /equipment-monitoring",
+            "GET /grid/balance/status"
+          ],
+          "retrieved": [
+            "GET /equipment-monitoring",
+            "GET /equipment-status",
+            "GET /grid/balance/status",
+            "GET /resources/list",
+            "POST /alerts/configure"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 839,
+          "chunk_tokens": [
+            137,
+            161,
+            123,
+            178,
+            240
+          ]
+        },
+        {
+          "query": "Ensure compliance with energy usage policies by deleting outdated alert configurations for a set threshold and uploading recent data from smart meters to better monitor and optimize energy consumption.",
+          "solution": [
+            "DELETE /alert-settings/{id}",
+            "POST /smart-meters/data"
+          ],
+          "retrieved": [
+            "DELETE /alert-settings/{id}",
+            "POST /alert-settings",
+            "POST /alerts/configure",
+            "POST /smart-meters/data",
+            "PUT /update-data"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 992,
+          "chunk_tokens": [
+            224,
+            240,
+            193,
+            203,
+            132
+          ]
+        },
+        {
+          "query": "Optimize the facility's energy consumption by analyzing past electricity demand for trend identification, reviewing the overall maintenance schedule to ensure operational efficiency, and assessing the cost analysis breakdown to identify areas of potential savings. Additionally, submit the integration status of renewable energy sources, update the current energy usage database with the latest available data, and evaluate the grid's balance to ensure real-time stability. Retrieve real-time wind energy generation data for supplementary insights and configure alerts to track and respond to unusual energy usage or thresholds effectively.",
+          "solution": [
+            "GET /electricity-demand",
+            "GET /maintenance-schedule",
+            "GET /cost-analysis",
+            "POST /renewable/integration/status",
+            "PUT /update-data",
+            "GET /grid/balance/status",
+            "GET /generation/wind",
+            "POST /alert-settings"
+          ],
+          "retrieved": [
+            "GET /forecast-usage",
+            "GET /real-time-data",
+            "GET /resources/list",
+            "POST /optimize-usage",
+            "PUT /update-data"
+          ],
+          "recall": 0.125,
+          "precision": 0.2,
+          "token": 895,
+          "chunk_tokens": [
+            193,
+            123,
+            218,
+            129,
+            232
+          ]
+        },
+        {
+          "query": "Create a comprehensive analysis combining future energy generation forecasts, energy usage predictions for specific sectors, and wind energy generation data. Incorporate renewable offset project submissions and review the list of all monitored resources to ensure alignment with the predicted energy requirements.",
+          "solution": [
+            "GET /generation/forecast",
+            "GET /forecast-usage",
+            "GET /resources/list",
+            "GET /generation/wind",
+            "POST /offset-projects"
+          ],
+          "retrieved": [
+            "GET /forecast-usage",
+            "GET /generation/forecast",
+            "GET /resources/list",
+            "GET /sector-trends",
+            "GET /statistics/comparative"
+          ],
+          "recall": 0.6,
+          "precision": 0.6,
+          "token": 764,
+          "chunk_tokens": [
+            232,
+            130,
+            139,
+            123,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "name": "materials",
+      "measurements": {
+        "recall": 0.4375,
+        "precision": 0.42857142857142855,
+        "f1": 0.43298969072164945,
+        "token": 806.6
+      },
+      "entries": [
+        {
+          "query": "Provide the materials used in a specific project identified by its project ID, along with recommendations for improving the recyclability of those materials. Additionally, suggest a new recycler that can process the improved materials, including their name, location, and the materials they accept.",
+          "solution": [
+            "POST /recyclers/suggestions",
+            "GET /projects/{id}/materials",
+            "GET /suggestions/material-improvements"
+          ],
+          "retrieved": [
+            "GET /projects/{id}/materials",
+            "GET /suggestions/material-improvements",
+            "POST /materials/classify",
+            "POST /recyclers/suggestions",
+            "PUT /materials/{id}"
+          ],
+          "recall": 1.0,
+          "precision": 0.6,
+          "token": 855,
+          "chunk_tokens": [
+            171,
+            146,
+            218,
+            185,
+            135
+          ]
+        },
+        {
+          "query": "Add a new mining site, schedule maintenance for its operational equipment, and generate a custom report that includes regulatory updates and the current operational status of the machinery. Retrieve the materials associated with a project at the site and remove any obsolete materials identified in the inventory.",
+          "solution": [
+            "POST /equipment/maintenance-schedule",
+            "GET /equipment-status",
+            "GET /regulatory-updates",
+            "POST /sites/add",
+            "GET /projects/{id}/materials",
+            "DELETE /inventory/material/{material_id}",
+            "POST /custom-report"
+          ],
+          "retrieved": [
+            "GET /data/historical",
+            "GET /equipment-status",
+            "GET /sites/resources-overview",
+            "POST /equipment/maintenance-schedule",
+            "POST /sites/add"
+          ],
+          "recall": 0.42857142857142855,
+          "precision": 0.6,
+          "token": 696,
+          "chunk_tokens": [
+            137,
+            117,
+            103,
+            105,
+            234
+          ]
+        },
+        {
+          "query": "Analyze the recyclability of all available materials and suggest improvements for each material. After identifying obsolete materials in inventory, remove them from the system. Additionally, start a performance analysis for the machinery related to processing these materials.",
+          "solution": [
+            "DELETE /inventory/material/{material_id}",
+            "GET /suggestions/material-improvements",
+            "POST /analysis/start",
+            "GET /materials"
+          ],
+          "retrieved": [
+            "DELETE /inventory/material/{material_id}",
+            "GET /materials",
+            "GET /suggestions/material-improvements",
+            "POST /materials/classify",
+            "POST /recyclers/suggestions"
+          ],
+          "recall": 0.75,
+          "precision": 0.6,
+          "token": 727,
+          "chunk_tokens": [
+            218,
+            97,
+            171,
+            146,
+            95
+          ]
+        },
+        {
+          "query": "Retrieve the various resource types available at different sites and analyze their associated market trends based on product categories or regions. Access the materials used in a specific project and align them with the updated material categories for proper classification. Subscribe to notifications for market trends and necessary updates. Finally, update a specific material's properties to ensure it aligns with the latest classifications and trends.",
+          "solution": [
+            "GET /sites/resources-overview",
+            "GET /market-trends",
+            "GET /projects/{id}/materials",
+            "POST /subscribe-updates",
+            "GET /materials/categories",
+            "PUT /materials/{id}"
+          ],
+          "retrieved": [
+            "GET /analysis/statistics",
+            "GET /geographical-analysis",
+            "GET /materials/categories",
+            "GET /suggestions/material-improvements",
+            "PUT /materials/{id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 809,
+          "chunk_tokens": [
+            168,
+            226,
+            146,
+            185,
+            84
+          ]
+        },
+        {
+          "query": "Analyze the market trends for specific product categories and retrieve the updated list of material categories for classification. Based on this analysis, procure new quantities for the required materials, validate their compliance by retrieving the calculation results for compliance checks, and remove any outdated materials identified in the inventory database during the procurement review process.",
+          "solution": [
+            "GET /market-trends",
+            "GET /materials/categories",
+            "DELETE /inventory/material/{material_id}",
+            "GET /calculations/{id}/result",
+            "POST /procurement/request"
+          ],
+          "retrieved": [
+            "DELETE /inventory/material/{material_id}",
+            "GET /analysis/statistics",
+            "GET /suggestions/material-improvements",
+            "POST /materials",
+            "POST /procurement/request"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 806,
+          "chunk_tokens": [
+            226,
+            97,
+            146,
+            107,
+            230
+          ]
+        },
+        {
+          "query": "Configure notification settings to receive daily updates about improvements for enhancing the recyclability of specific materials and ensure notifications are enabled for all types.",
+          "solution": [
+            "GET /suggestions/material-improvements",
+            "PUT /settings/notifications"
+          ],
+          "retrieved": [
+            "GET /suggestions/material-improvements",
+            "POST /materials/classify",
+            "POST /subscribe-updates",
+            "PUT /materials/{id}",
+            "PUT /settings/notifications"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 850,
+          "chunk_tokens": [
+            132,
+            146,
+            169,
+            218,
+            185
+          ]
+        },
+        {
+          "query": "Create a shipment tracking strategy for a project. First, retrieve the materials used in the project to identify relevant items. Then, subscribe to notifications for updates related to the shipment status and strategic recommendations. Finally, generate strategy recommendations for improving shipment efficiency based on the material data and real-time shipment tracking updates.",
+          "solution": [
+            "POST /subscribe-updates",
+            "GET /projects/{id}/materials",
+            "POST /strategy-recommendations",
+            "GET /logistics/tracking/{shipment_id}"
+          ],
+          "retrieved": [
+            "GET /logistics/tracking/{shipment_id}",
+            "GET /suggestions/material-improvements",
+            "PATCH /logistics/route",
+            "POST /procurement/request",
+            "PUT /settings/notifications"
+          ],
+          "recall": 0.25,
+          "precision": 0.2,
+          "token": 823,
+          "chunk_tokens": [
+            164,
+            151,
+            132,
+            230,
+            146
+          ]
+        },
+        {
+          "query": "Analyze the compliance of specific materials against defined standards and update their properties to align with compliance requirements. Initiate a detailed performance analysis for the machinery used to process these materials. Enable notifications to receive updates on material compliance and machinery performance. Retrieve the real-time metrics of the machinery involved and analyze the resource types available at various sites to identify and optimize material usage for compliance and operational efficiency.",
+          "solution": [
+            "GET /materials/{id}/compliance",
+            "PUT /materials/{id}",
+            "POST /analysis/start",
+            "PUT /settings/notifications",
+            "GET /equipment/{id}/metrics",
+            "GET /sites/resources-overview"
+          ],
+          "retrieved": [
+            "GET /materials",
+            "GET /materials/{id}",
+            "GET /materials/{id}/compliance",
+            "GET /suggestions/material-improvements",
+            "POST /materials"
+          ],
+          "recall": 0.16666666666666666,
+          "precision": 0.2,
+          "token": 629,
+          "chunk_tokens": [
+            121,
+            107,
+            160,
+            146,
+            95
+          ]
+        },
+        {
+          "query": "Retrieve a list of all available materials and classify each material to determine their recyclability. For materials requiring compliance checks, retrieve their detailed compliance calculation results. Update shipment routes based on the classification and compliance analysis. Check the current inventory status to verify the availability of these materials and schedule a maintenance update for the machinery used to process them. Finally, analyze resource usage statistics to optimize the material handling process.",
+          "solution": [
+            "POST /equipment/maintenance-schedule",
+            "GET /resource-usage-statistics",
+            "PATCH /logistics/route",
+            "GET /materials",
+            "GET /calculations/{id}/result",
+            "GET /inventory/status",
+            "POST /materials/classify"
+          ],
+          "retrieved": [
+            "GET /analysis/statistics",
+            "GET /materials",
+            "POST /materials/classify",
+            "POST /procurement/request"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.5,
+          "token": 939,
+          "chunk_tokens": [
+            218,
+            95,
+            230,
+            170,
+            226
+          ]
+        },
+        {
+          "query": "Generate a detailed historical report containing data logs for equipment and site production metrics within a specific date range. Additionally, retrieve resource usage statistics to analyze operational efficiency trends and remove outdated materials from the system to optimize inventory management. Finally, request a custom report summarizing historical data insights and future recommendations for improving resource utilization and inventory handling strategies.",
+          "solution": [
+            "DELETE /materials/{id}",
+            "POST /custom-report",
+            "GET /resource-usage-statistics",
+            "GET /data/historical"
+          ],
+          "retrieved": [
+            "GET /analysis/statistics",
+            "GET /data/historical",
+            "GET /historical-data",
+            "GET /resource-usage-statistics",
+            "POST /reports/generate"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 932,
+          "chunk_tokens": [
+            234,
+            161,
+            233,
+            78,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "name": "industrials",
+      "measurements": {
+        "recall": 0.3333333333333333,
+        "precision": 0.32,
+        "f1": 0.32653061224489793,
+        "token": 900.0
+      },
+      "entries": [
+        {
+          "query": "I need a comprehensive summary of all existing orders along with the real-time operational status of monitored machinery, future project resource and budget forecasts, and the usage analytics for workforce skill completion rates. Additionally, update the configuration settings for a specific machinery with ID 123 and create a new project with detailed parameters. Include information about any available resources utilized across these tasks.",
+          "solution": [
+            "GET /orders",
+            "GET /machinery_health",
+            "GET /forecast",
+            "POST /projects",
+            "GET /analytics/completion-rates",
+            "GET /resources",
+            "PUT /machinery_config/{id}"
+          ],
+          "retrieved": [
+            "GET /analytics/predictions",
+            "GET /machinery_health",
+            "GET /maintenance_schedule",
+            "PUT /machinery_config/{id}",
+            "PUT /tasks/{taskId}"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.4,
+          "token": 869,
+          "chunk_tokens": [
+            157,
+            226,
+            191,
+            130,
+            165
+          ]
+        },
+        {
+          "query": "Update the emissions thresholds for a facility with ID 567 to ensure compliance with regulatory limits, retrieve the updated workforce skill and training completion rates for analytics purposes, and simultaneously fetch the emissions data for the same facility. Additionally, modify the details of an existing task identified by task ID 789 to allocate resources effectively while submitting a support ticket detailing the changes made and any technical assistance needed.",
+          "solution": [
+            "POST /support/tickets",
+            "GET /analytics/completion-rates",
+            "PUT /tasks/{taskId}",
+            "GET /facilities/{facility_id}/emissions"
+          ],
+          "retrieved": [
+            "GET /facilities/{facility_id}/emissions",
+            "POST /data/manual-entry",
+            "PUT /facilities/{facility_id}/thresholds",
+            "PUT /machinery_config/{id}",
+            "PUT /tasks/{taskId}"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 985,
+          "chunk_tokens": [
+            198,
+            210,
+            157,
+            226,
+            194
+          ]
+        },
+        {
+          "query": "Generate predictions for future maintenance requirements of monitored machinery, create a new project with a specified budget and timeline, fetch detailed information about an inventory item using its ID, update the profile of a user with their latest information, and compile a comprehensive system report summarizing the operational health and maintenance status.",
+          "solution": [
+            "GET /analytics/predictions",
+            "POST /projects",
+            "GET /items/{id}",
+            "PUT /users/{userId}/profile",
+            "GET /system_report"
+          ],
+          "retrieved": [
+            "GET /analytics/predictions",
+            "GET /machinery_health",
+            "GET /maintenance_schedule",
+            "GET /system_report",
+            "PUT /machinery_config/{id}"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 725,
+          "chunk_tokens": [
+            165,
+            130,
+            191,
+            82,
+            157
+          ]
+        },
+        {
+          "query": "Retrieve the detailed information for a specific construction project using its unique ID, then delete the project to free up resources, and finally fetch the upcoming maintenance schedules for all monitored machinery to plan for resource allocation.",
+          "solution": [
+            "GET /projects/{projectId}",
+            "DELETE /projects/{projectId}",
+            "GET /maintenance_schedule"
+          ],
+          "retrieved": [
+            "DELETE /projects/{projectId}",
+            "GET /projects/{projectId}",
+            "GET /resources",
+            "POST /projects",
+            "PUT /machinery_config/{id}"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 1195,
+          "chunk_tokens": [
+            478,
+            104,
+            194,
+            157,
+            262
+          ]
+        },
+        {
+          "query": "Mark a specific skill assessment as complete and retrieve available resources for operational allocation while reviewing the real-time operational status of all monitored machinery. Simultaneously, update the details of an existing task to optimize resource distribution, and delete a construction project after confirming the resource utilization.",
+          "solution": [
+            "DELETE /projects/{projectId}",
+            "GET /machinery_health",
+            "PUT /tasks/{taskId}",
+            "GET /inventory/resources",
+            "POST /skill-assessments/{assessmentId}/complete"
+          ],
+          "retrieved": [
+            "GET /analytics/completion-rates",
+            "GET /machinery_health",
+            "GET /resources",
+            "GET /skill-assessments",
+            "POST /allocation"
+          ],
+          "recall": 0.2,
+          "precision": 0.2,
+          "token": 825,
+          "chunk_tokens": [
+            194,
+            170,
+            151,
+            191,
+            119
+          ]
+        },
+        {
+          "query": "Submit feedback with suggestions for service improvement, mark a specific skill assessment as completed, retrieve the historical sensor data of machinery with a given ID, add a new inventory item with detailed parameters, and delete an existing construction project after handling the related resource allocation.",
+          "solution": [
+            "DELETE /projects/{projectId}",
+            "POST /feedback/suggestions",
+            "POST /skill-assessments/{assessmentId}/complete",
+            "GET /sensor_data/{id}",
+            "POST /items"
+          ],
+          "retrieved": [
+            "GET /resources",
+            "GET /sensor_data/{id}",
+            "POST /allocation",
+            "POST /skill-assessments/{assessmentId}/complete",
+            "PUT /budgets/{projectId}"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 996,
+          "chunk_tokens": [
+            209,
+            170,
+            227,
+            194,
+            196
+          ]
+        },
+        {
+          "query": "Submit a support ticket to report an issue related to uploading sensor data, provide suggestions for improving the service functionality, retrieve specific details of a construction project by its unique ID to confirm accuracy before initiating updates, and upload a new sensor data file for processing and analysis.",
+          "solution": [
+            "POST /support/tickets",
+            "POST /feedback/suggestions",
+            "GET /projects/{projectId}",
+            "POST /sensor_data/upload"
+          ],
+          "retrieved": [
+            "DELETE /projects/{projectId}",
+            "GET /sensor_data/{id}",
+            "POST /alerts",
+            "POST /data/manual-entry",
+            "POST /sensor_data/upload"
+          ],
+          "recall": 0.25,
+          "precision": 0.2,
+          "token": 804,
+          "chunk_tokens": [
+            117,
+            194,
+            196,
+            104,
+            193
+          ]
+        },
+        {
+          "query": "Create multiple new orders for industrial goods and retrieve a summary of all existing orders to confirm the updates. Fetch detailed information for a specific order using its unique ID, analyze predictive maintenance recommendations to allocate resources, and remove an inventory item to optimize operations effectively.",
+          "solution": [
+            "GET /orders",
+            "DELETE /items/{id}",
+            "GET /orders/{id}",
+            "POST /orders",
+            "GET /analytics/predictions"
+          ],
+          "retrieved": [
+            "GET /analytics/predictions",
+            "GET /items",
+            "POST /items",
+            "PUT /items/{id}",
+            "PUT /machinery_config/{id}"
+          ],
+          "recall": 0.2,
+          "precision": 0.2,
+          "token": 902,
+          "chunk_tokens": [
+            194,
+            165,
+            173,
+            157,
+            213
+          ]
+        },
+        {
+          "query": "I need to adjust the budget allocations for a specific project by rearranging the category-specific costs and ensure the total budget aligns with the new requirements. Additionally, retrieve the real-time health status of all monitored machinery to assess their operational efficiency, and submit feedback about the improved experience with the system after using these features. Provide a detailed breakdown of a specific order using its unique ID to verify its contents and confirm the completion of a skill assessment module for better workforce analytics.",
+          "solution": [
+            "PUT /budgets/{projectId}",
+            "GET /machinery_health",
+            "POST /feedback",
+            "GET /orders/{id}",
+            "POST /skill-assessments/{assessmentId}/complete"
+          ],
+          "retrieved": [
+            "GET /resources",
+            "GET /skill-assessments",
+            "POST /allocation",
+            "PUT /budgets/{projectId}",
+            "PUT /machinery_config/{id}"
+          ],
+          "recall": 0.2,
+          "precision": 0.2,
+          "token": 899,
+          "chunk_tokens": [
+            227,
+            194,
+            170,
+            157,
+            151
+          ]
+        },
+        {
+          "query": "Update the status and details of an existing order to refine the delivery timeline and accuracy. Simultaneously, adjust the emission thresholds for a specific facility to comply with updated environmental regulations. Apply for a user-specific certification exam to verify their expertise, retrieve detailed information about a specific inventory item to confirm the availability of necessary goods, and submit user feedback about the effectiveness of these system operations.",
+          "solution": [
+            "PUT /orders/{id}",
+            "PUT /facilities/{facility_id}/thresholds",
+            "POST /certifications/{certId}/apply",
+            "GET /items/{id}",
+            "POST /feedback"
+          ],
+          "retrieved": [
+            "GET /inventory/resources",
+            "GET /reports/environmental-insights",
+            "POST /certifications/{certId}/apply",
+            "POST /data/manual-entry",
+            "PUT /facilities/{facility_id}/thresholds"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 800,
+          "chunk_tokens": [
+            194,
+            198,
+            178,
+            99,
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "name": "consumer discretionary",
+      "measurements": {
+        "recall": 0.5,
+        "precision": 0.42,
+        "f1": 0.4565217391304348,
+        "token": 771.5
+      },
+      "entries": [
+        {
+          "query": "Update the details of an existing reservation with ID 123 to shift the check-in date to \"2023-11-22\" and the check-out date to \"2023-11-27\". Then, optimize the vehicle inventory by submitting the current stock of models and their quantities, ensuring the inventory aligns with market demand. Analyze the performance metrics of product categories to see which ones are driving the most sales and engagement. Finally, process the payment for the updated reservation using a provided payment method to complete the booking.",
+          "solution": [
+            "PUT /reservations/{id}",
+            "POST /inventory/optimize",
+            "GET /categories/performance",
+            "POST /payment/checkout"
+          ],
+          "retrieved": [
+            "GET /dealerships/sales-report",
+            "POST /guest-preferences/{id}",
+            "POST /inventory/optimize",
+            "POST /manufacturer/goals",
+            "PUT /reservations/{id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 980,
+          "chunk_tokens": [
+            178,
+            227,
+            238,
+            169,
+            168
+          ]
+        },
+        {
+          "query": "Retrieve a detailed sales report for the dealership with ID \"567\" for the past 6 months to assess its performance and identify key trends. Book a specific event with ID \"Expo123\" to organize a promotional activity for the dealership, ensuring all necessary user and payment details are provided. Finally, update the details of room with ID \"301\" to change its nightly rate to $200 due to increased market demand.",
+          "solution": [
+            "GET /dealerships/sales-report",
+            "POST /events/book",
+            "PUT /rooms/{id}"
+          ],
+          "retrieved": [
+            "GET /dealerships/sales-report",
+            "GET /vehicle-data/trends",
+            "POST /manufacturer/goals",
+            "PUT /reservations/{id}",
+            "PUT /rooms/{id}"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 1037,
+          "chunk_tokens": [
+            238,
+            169,
+            138,
+            178,
+            314
+          ]
+        },
+        {
+          "query": "Create a comprehensive marketing campaign by analyzing the effectiveness of previous campaigns to refine strategies and improve ROI. Remove outdated menus by deleting specific menu entries and ensure that selected menus align with the campaign goals by retrieving and reviewing menu details. Simultaneously, adjust the nightly rate for room ID \"301\" to reflect updated market demand and pricing strategies. Explore available tours to incorporate cross-promotional opportunities into the campaign. Update an existing reservation to ensure it aligns with the campaign timeline and special offers.",
+          "solution": [
+            "POST /marketing/campaign-effectiveness",
+            "PUT /rooms/{id}",
+            "GET /tours/list",
+            "GET /menus/{id}",
+            "PUT /reservations/{id}",
+            "DELETE /menus/{id}"
+          ],
+          "retrieved": [
+            "POST /inventory/optimize",
+            "POST /manufacturer/goals",
+            "POST /marketing/campaign-effectiveness",
+            "POST /marketing/tasks",
+            "POST /menus"
+          ],
+          "recall": 0.16666666666666666,
+          "precision": 0.2,
+          "token": 819,
+          "chunk_tokens": [
+            209,
+            115,
+            227,
+            169,
+            99
+          ]
+        },
+        {
+          "query": "Develop a targeted marketing plan by analyzing regional sales comparisons to identify high-performing areas and evaluate category performance metrics to determine which product categories contribute the most to sales and engagement. Submit a new room listing with its details to create promotional packages for high-demand areas, and propose new marketing tasks focused on these regions to maximize outreach. Simultaneously, refine the marketing approach by evaluating the past campaign effectiveness to improve ROI and remove outdated or irrelevant alerts from the system to streamline campaign monitoring.",
+          "solution": [
+            "POST /marketing/campaign-effectiveness",
+            "GET /regional/sales-comparisons",
+            "GET /categories/performance",
+            "DELETE /alerts/unwanted",
+            "POST /rooms",
+            "POST /marketing/tasks"
+          ],
+          "retrieved": [
+            "GET /categories/performance",
+            "GET /destinations/highlights",
+            "GET /regional/sales-comparisons",
+            "POST /marketing/campaign-effectiveness",
+            "POST /marketing/tasks"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.8,
+          "token": 598,
+          "chunk_tokens": [
+            209,
+            115,
+            83,
+            86,
+            105
+          ]
+        },
+        {
+          "query": "To prepare for an upcoming promotional campaign, analyze the sales performance across various regions to identify areas of high potential and determine the top trending products to feature in the campaign. After finalizing the campaign's focus, complete the payment process for previously selected bookings and partnerships necessary for the promotional activities.",
+          "solution": [
+            "GET /regional/sales-comparisons",
+            "GET /trends/top-products",
+            "POST /payment/checkout"
+          ],
+          "retrieved": [
+            "GET /categories/performance",
+            "GET /destinations/highlights",
+            "GET /sales/predictions",
+            "POST /marketing/campaign-effectiveness",
+            "POST /payment/checkout"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "token": 653,
+          "chunk_tokens": [
+            209,
+            83,
+            146,
+            86,
+            129
+          ]
+        },
+        {
+          "query": "Remove an ingredient with ID \"xyz123\" that is no longer available for menu creation to streamline ingredient management, and retrieve the preferences of a guest with ID \"456\" to ensure updated preferences are applied to their next reservation.",
+          "solution": [
+            "DELETE /ingredients/{id}",
+            "GET /guest-preferences/{id}"
+          ],
+          "retrieved": [
+            "DELETE /ingredients/{id}",
+            "GET /menus/{id}",
+            "POST /guest-preferences/{id}",
+            "PUT /menus/{id}",
+            "PUT /reservations/{id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 697,
+          "chunk_tokens": [
+            91,
+            144,
+            116,
+            168,
+            178
+          ]
+        },
+        {
+          "query": "Create a preview of a new campaign showcasing the highlighted destinations for an upcoming travel season. Simultaneously, retrieve the personalized itinerary of a user to identify any conflicting activities and remove unwanted events from their itinerary as needed. Finally, evaluate the effectiveness of the simulated campaign to ensure it aligns with the marketing objectives before proceeding with its rollout.",
+          "solution": [
+            "GET /itinerary/view",
+            "GET /destinations/highlights",
+            "DELETE /itinerary/cancel",
+            "POST /simulate-preview",
+            "POST /marketing/campaign-effectiveness"
+          ],
+          "retrieved": [
+            "GET /destinations/highlights",
+            "GET /itinerary/view",
+            "POST /events/book",
+            "POST /marketing/campaign-effectiveness",
+            "POST /marketing/tasks"
+          ],
+          "recall": 0.6,
+          "precision": 0.6,
+          "token": 625,
+          "chunk_tokens": [
+            80,
+            209,
+            86,
+            135,
+            115
+          ]
+        },
+        {
+          "query": "Create a new room listing with its details, such as type and price, to meet market demand and help maximize revenue potential. Simultaneously, cancel a conflicting item from a user's itinerary to ensure smooth scheduling. Update the preferences of a guest to reflect their latest request for improved personalization during their next booking. Evaluate the engagement statistics of a loyalty program to determine its effectiveness in retaining customers and boosting revenue. Access predictive analytics for market demand to align future strategies and refine planning. Analyze the performance of various product categories to identify top performers and strategize offerings based on their success metrics.",
+          "solution": [
+            "POST /rooms",
+            "DELETE /itinerary/cancel",
+            "POST /guest-preferences/{id}",
+            "GET /loyalty/engagement-stats",
+            "GET /market-demand/forecasts",
+            "GET /categories/performance"
+          ],
+          "retrieved": [
+            "GET /categories/performance",
+            "GET /loyalty/engagement-stats",
+            "POST /manufacturer/goals",
+            "POST /marketing/tasks",
+            "POST /rooms"
+          ],
+          "recall": 0.5,
+          "precision": 0.6,
+          "token": 578,
+          "chunk_tokens": [
+            84,
+            115,
+            127,
+            83,
+            169
+          ]
+        },
+        {
+          "query": "Set sales goals for a manufacturer with the ID \"manu123\" to achieve a target of selling 10,000 units within the next quarter while ensuring strategies align with market demands. Simultaneously, remove an outdated ingredient with the ID \"ingredient789\" from the system to optimize menu management. Analyze geographic consumer trends to identify regions with the highest demand for similar products, and retrieve the detailed sales performance report for a dealership with ID \"dealership456\" over the past year to evaluate its impact within the targeted region.",
+          "solution": [
+            "POST /manufacturer/goals",
+            "DELETE /ingredients/{id}",
+            "GET /geographic/trends",
+            "GET /dealerships/sales-report"
+          ],
+          "retrieved": [
+            "GET /dealerships/sales-report",
+            "GET /regional/sales-comparisons",
+            "GET /vehicle-data/trends",
+            "POST /inventory/optimize",
+            "POST /manufacturer/goals"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 1053,
+          "chunk_tokens": [
+            169,
+            238,
+            227,
+            314,
+            105
+          ]
+        },
+        {
+          "query": "Create a new marketing strategy by submitting tasks designed to drive customer engagement for an upcoming promotional campaign and evaluate the performance of a previous campaign to identify areas for improvement and maximize ROI. Additionally, remove outdated menu entries that no longer align with the campaign objectives to ensure streamlined and relevant offerings.",
+          "solution": [
+            "DELETE /menus/{id}",
+            "POST /marketing/tasks",
+            "POST /marketing/campaign-effectiveness"
+          ],
+          "retrieved": [
+            "GET /categories/performance",
+            "POST /manufacturer/goals",
+            "POST /marketing/campaign-effectiveness",
+            "POST /marketing/tasks",
+            "POST /menus"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 675,
+          "chunk_tokens": [
+            209,
+            115,
+            99,
+            169,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "name": "consumer staples",
+      "measurements": {
+        "recall": 0.3695652173913043,
+        "precision": 0.34,
+        "f1": 0.3541666666666667,
+        "token": 646.8
+      },
+      "entries": [
+        {
+          "query": "Retrieve the list of available product categories to categorize a new sustainable household item under the \"Eco Products\" category. Register the product for monitoring, analyze sales trends within the \"Eco Products\" category to identify market patterns, forecast inventory needs based on predicted demand for the product, add a supplier to provide the product, and retrieve detailed information about the registered product using its ID.",
+          "solution": [
+            "POST /product/register",
+            "GET /analysis/trends",
+            "POST /analytics/forecast",
+            "GET /products/{product_id}",
+            "POST /supplier/add",
+            "GET /categories"
+          ],
+          "retrieved": [
+            "DELETE /products/{productId}",
+            "GET /categories",
+            "GET /product/metrics",
+            "GET /recommendations",
+            "POST /analytics"
+          ],
+          "recall": 0.16666666666666666,
+          "precision": 0.2,
+          "token": 514,
+          "chunk_tokens": [
+            156,
+            76,
+            70,
+            114,
+            98
+          ]
+        },
+        {
+          "query": "Identify possible allergens in the current food supply chain overview to ensure that products meet allergen-free compliance requirements.",
+          "solution": [
+            "GET /allergens",
+            "GET /supplychain/overview"
+          ],
+          "retrieved": [
+            "GET /allergens",
+            "GET /food-categories",
+            "GET /food-items",
+            "GET /suppliers/list",
+            "GET /supplychain/overview"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 645,
+          "chunk_tokens": [
+            104,
+            130,
+            145,
+            120,
+            146
+          ]
+        },
+        {
+          "query": "Identify inefficiencies or risks in the current supply chain by analyzing sustainability performance and retrieving detailed metrics for specific segments. Simultaneously, review historical supply chain data patterns to uncover trends in efficiency and delete outdated or irrelevant custom recipes that may no longer support optimization efforts.",
+          "solution": [
+            "DELETE /custom-recipes/{id}",
+            "GET /analytics/patterns",
+            "GET /supplychain/overview",
+            "GET /supplychain/{id}/metrics"
+          ],
+          "retrieved": [
+            "GET /performance/metrics",
+            "GET /product/metrics",
+            "GET /supplychain/overview",
+            "GET /supplychain/{id}/metrics",
+            "PUT /supplier/{id}/update"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 784,
+          "chunk_tokens": [
+            160,
+            166,
+            156,
+            172,
+            130
+          ]
+        },
+        {
+          "query": "Analyze the current inventory levels across all locations to identify items with insufficient stock, submit an order to restock these items based on predicted demand, retrieve detailed supply chain metrics for segments responsible for delivering the ordered items, review the overall supply chain overview for potential inefficiencies, and examine waste reports to ensure minimal loss during the restocking process.",
+          "solution": [
+            "GET /waste/reports",
+            "GET /supplychain/overview",
+            "POST /orders/new",
+            "GET /inventory/status",
+            "GET /supplychain/{id}/metrics"
+          ],
+          "retrieved": [
+            "GET /performance/metrics",
+            "GET /supplychain/overview",
+            "GET /waste/reports",
+            "POST /inventory/restock",
+            "POST /orders"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 770,
+          "chunk_tokens": [
+            95,
+            225,
+            166,
+            154,
+            130
+          ]
+        },
+        {
+          "query": "Analyze the system's overall performance metrics to evaluate the effectiveness of existing inventory management and create a new product entry for a biodegradable cleaning product to monitor its impact on sustainability performance.",
+          "solution": [
+            "GET /performance/metrics",
+            "POST /products"
+          ],
+          "retrieved": [
+            "GET /performance/metrics",
+            "GET /product/metrics",
+            "GET /supplychain/{id}/metrics",
+            "POST /supplier/add",
+            "PUT /supplier/{id}/update"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 789,
+          "chunk_tokens": [
+            156,
+            166,
+            135,
+            160,
+            172
+          ]
+        },
+        {
+          "query": "Update user dietary preferences to reflect a lactose-free and low-carb diet, retrieve detailed nutritional information about a specific food item to confirm its suitability for the updated preferences, get the list of all available suppliers to find those offering suitable items, add a new supplier providing lactose-free and low-carb food products, update the details of an existing supplier to include more accurate contact information, retrieve the list of all available consumer staple products to cross-check with the updated food preferences, and finally delete a specific consumer staple product that does not align with the dietary requirements.",
+          "solution": [
+            "GET /products",
+            "POST /supplier/add",
+            "PUT /supplier/{id}/update",
+            "PUT /user-preferences",
+            "GET /suppliers/list",
+            "DELETE /products/{productId}",
+            "GET /food-items/{id}"
+          ],
+          "retrieved": [
+            "GET /food-categories",
+            "GET /food-items",
+            "GET /products",
+            "POST /orders",
+            "PUT /user-preferences"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.4,
+          "token": 590,
+          "chunk_tokens": [
+            122,
+            95,
+            145,
+            108,
+            120
+          ]
+        },
+        {
+          "query": "Submit feedback for a new food product regarding its nutritional value, retrieve a detailed sustainability compliance report for all products to verify environmental impact, delete a specific product from the digital platform that shows poor compliance, and gather a list of all available food items to recommend alternatives to users.",
+          "solution": [
+            "POST /feedback",
+            "GET /report/daily",
+            "DELETE /products/{productId}",
+            "GET /food-items"
+          ],
+          "retrieved": [
+            "GET /food-categories",
+            "GET /food-items",
+            "GET /product/metrics",
+            "GET /report/daily",
+            "POST /supplier/add"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 657,
+          "chunk_tokens": [
+            101,
+            145,
+            135,
+            156,
+            120
+          ]
+        },
+        {
+          "query": "Categorize a new eco-friendly household staple under an appropriate category, submit feedback regarding its market value and usability, forecast demand for similar eco-friendly products using sales data, identify trends in product satisfaction through analytics, restock items based on predicted demand, and generate a comprehensive report on the impact of these products in the associated market category.",
+          "solution": [
+            "POST /feedback",
+            "POST /orders",
+            "POST /analytics",
+            "GET /categories",
+            "POST /analytics/forecast",
+            "POST /inventory/restock"
+          ],
+          "retrieved": [
+            "GET /products",
+            "GET /promotions",
+            "GET /recommendations",
+            "POST /analytics",
+            "POST /orders"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 458,
+          "chunk_tokens": [
+            114,
+            108,
+            70,
+            95,
+            71
+          ]
+        },
+        {
+          "query": "Evaluate the impact of removing a specific non-performing product from the system, update the sustainable product details with improved ecological attributes, remove items with excess or obsolete inventory to optimize storage, analyze key performance metrics to measure the improvement in ecological impact after changes, forecast inventory demand for sustainable products using historical data, retrieve the available categories to categorize new items, and fetch a list of available food categories to align with sustainable product offerings.",
+          "solution": [
+            "DELETE /products/{productId}",
+            "PUT /product/update",
+            "DELETE /inventory/remove",
+            "GET /performance/metrics",
+            "POST /analytics/forecast",
+            "GET /categories",
+            "GET /food-categories"
+          ],
+          "retrieved": [
+            "GET /performance/metrics",
+            "GET /product/metrics",
+            "GET /recommendations",
+            "GET /supplychain/{id}/metrics",
+            "POST /analytics"
+          ],
+          "recall": 0.14285714285714285,
+          "precision": 0.2,
+          "token": 666,
+          "chunk_tokens": [
+            156,
+            166,
+            70,
+            160,
+            114
+          ]
+        },
+        {
+          "query": "Identify recommended products based on sales data trends, retrieve a list of all available food categories to understand the nutritional scope of these products, and gather a list of suppliers to find those offering the identified recommended products.",
+          "solution": [
+            "GET /recommendations",
+            "GET /food-categories",
+            "GET /suppliers"
+          ],
+          "retrieved": [
+            "GET /food-categories",
+            "GET /food-items",
+            "GET /recommendations",
+            "GET /suppliers/list",
+            "POST /analytics"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 595,
+          "chunk_tokens": [
+            70,
+            114,
+            145,
+            120,
+            146
+          ]
+        }
+      ]
+    },
+    {
+      "name": "health care",
+      "measurements": {
+        "recall": 0.36,
+        "precision": 0.391304347826087,
+        "f1": 0.37499999999999994,
+        "token": 832.8
+      },
+      "entries": [
+        {
+          "query": "Retrieve the system's current configuration settings to confirm compliance parameters, check the available health insurance policies to ensure coverage details, update the details of a specific patient\u2019s profile, and then modify the details of a submitted insurance claim based on the updated information.",
+          "solution": [
+            "GET /settings",
+            "PUT /claims/{claim_id}",
+            "PUT /patients/{id}",
+            "GET /policies"
+          ],
+          "retrieved": [
+            "GET /patients/{patient_id}/history",
+            "GET /policies",
+            "GET /policies/{policy_id}/coverage",
+            "PUT /claims/{claim_id}",
+            "PUT /patients/{id}"
+          ],
+          "recall": 0.75,
+          "precision": 0.6,
+          "token": 763,
+          "chunk_tokens": [
+            163,
+            180,
+            167,
+            111,
+            142
+          ]
+        },
+        {
+          "query": "Retrieve active health alerts to identify patients requiring attention. Validate their insurance policies to confirm coverage eligibility. Access their health metric readings and detailed medical records to analyze and document significant findings. Record these findings in their medical history, update existing insurance claims with the new information, and dismiss resolved alerts. Finally, verify that the system's current configuration settings comply with standard regulations.",
+          "solution": [
+            "POST /alerts/dismiss",
+            "PUT /claims/{claim_id}",
+            "GET /settings",
+            "GET /readings",
+            "GET /patients/{id}/records",
+            "POST /records/{patient_id}",
+            "POST /policies/validate"
+          ],
+          "retrieved": [
+            "GET /patients/{id}/records",
+            "GET /patients/{patient_id}/history",
+            "GET /policies",
+            "POST /alerts",
+            "POST /readings"
+          ],
+          "recall": 0.14285714285714285,
+          "precision": 0.2,
+          "token": 811,
+          "chunk_tokens": [
+            180,
+            187,
+            111,
+            212,
+            121
+          ]
+        },
+        {
+          "query": "Update the details of a specific patient to correct an address error, retrieve their healthcare provider information to ensure accuracy, modify their scheduled appointment to reflect a new time, verify the updated appointment information by retrieving its details, and adjust inventory levels of required medical supplies for the updated appointment.",
+          "solution": [
+            "GET /appointments/{id}",
+            "POST /inventory/update",
+            "PATCH /appointments/{id}",
+            "GET /providers",
+            "PUT /patients/{id}"
+          ],
+          "retrieved": [
+            "GET /appointments/{id}",
+            "POST /patients",
+            "POST /providers/register",
+            "PUT /patients/{id}"
+          ],
+          "recall": 0.4,
+          "precision": 0.5,
+          "token": 904,
+          "chunk_tokens": [
+            167,
+            166,
+            202,
+            138,
+            231
+          ]
+        },
+        {
+          "query": "Retrieve a list of active alerts to identify potential issues, fetch the details of all registered patients to identify those linked to the alerts, verify the system's compliance status to ensure regulatory adherence, and update the details of any scheduled appointments mentioned in the alerts to resolve scheduling conflicts or inaccuracies.",
+          "solution": [
+            "PATCH /appointments/{id}",
+            "GET /patients",
+            "GET /compliance/status",
+            "GET /alerts"
+          ],
+          "retrieved": [
+            "GET /alerts",
+            "GET /patients",
+            "POST /alerts",
+            "PUT /patients/{id}"
+          ],
+          "recall": 0.5,
+          "precision": 0.5,
+          "token": 806,
+          "chunk_tokens": [
+            208,
+            187,
+            167,
+            96,
+            148
+          ]
+        },
+        {
+          "query": "Register a new patient in the system with their full details, retrieve their list of upcoming scheduled consultations to plan their treatment accordingly, validate their insurance coverage for the planned consultations, securely share their medical data with a designated healthcare provider to discuss treatment options, and finally register another patient using the same process if needed.",
+          "solution": [
+            "POST /patients",
+            "GET /patients/{id}/scheduled-consultations",
+            "POST /policies/validate",
+            "POST /secure-data-exchange"
+          ],
+          "retrieved": [
+            "GET /patients",
+            "GET /patients/{patient_id}/history",
+            "POST /patients",
+            "POST /providers/register",
+            "PUT /patients/{id}"
+          ],
+          "recall": 0.25,
+          "precision": 0.2,
+          "token": 783,
+          "chunk_tokens": [
+            138,
+            167,
+            96,
+            202,
+            180
+          ]
+        },
+        {
+          "query": "Organize a virtual consultation for a patient by first retrieving their upcoming scheduled consultations to check for availability, then analyzing their detailed medical records to prepare for the session. Proceed to initiate the consultation, during which provide an activity overview report to the healthcare provider for reference. Monitor insurance claim statuses for the patient and update their existing claims if any changes are required. Finally, dismiss related alerts after addressing the identified issues during the consultation.",
+          "solution": [
+            "GET /patients/{id}/scheduled-consultations",
+            "GET /reports/overview",
+            "PUT /claims/{claim_id}",
+            "POST /alerts/dismiss",
+            "POST /virtual-consultations",
+            "GET /patients/{id}/records",
+            "GET /claims"
+          ],
+          "retrieved": [
+            "GET /consultation-tools",
+            "GET /patients/{id}/scheduled-consultations",
+            "GET /patients/{patient_id}/history",
+            "PATCH /consultations/{id}/status",
+            "POST /virtual-consultations"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.4,
+          "token": 938,
+          "chunk_tokens": [
+            199,
+            147,
+            207,
+            205,
+            180
+          ]
+        },
+        {
+          "query": "Analyze the specialized healthcare services offered by a specific provider using their unique ID, review the system's latest compliance status to ensure that all offered services align with regulations, generate an activity report to evaluate recent system performance, and retrieve aggregated claim statistics to assess the overall efficiency of the claims handling process.",
+          "solution": [
+            "GET /compliance/status",
+            "GET /reports/overview",
+            "GET /analytics/claim-statistics",
+            "GET /providers/{id}"
+          ],
+          "retrieved": [
+            "DELETE /patients/{id}",
+            "GET /patients/{id}",
+            "GET /patients/{patient_id}/history",
+            "GET /providers/{id}"
+          ],
+          "recall": 0.25,
+          "precision": 0.25,
+          "token": 730,
+          "chunk_tokens": [
+            122,
+            180,
+            102,
+            98,
+            228
+          ]
+        },
+        {
+          "query": "Fetch all registered providers to analyze available services, securely exchange medical data with a specific provider for collaboration, retrieve all recorded health metric readings within a specified timeframe, identify active alerts related to any discrepancies, validate and update the address information of a specific patient, and finally verify the system's current configuration to ensure it aligns with compliance standards.",
+          "solution": [
+            "GET /settings",
+            "GET /providers",
+            "POST /secure-data-exchange",
+            "GET /readings",
+            "GET /alerts",
+            "PUT /patients/{id}"
+          ],
+          "retrieved": [
+            "GET /providers/{id}",
+            "GET /readings",
+            "POST /alerts",
+            "POST /readings",
+            "POST /secure-data-exchange"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 1014,
+          "chunk_tokens": [
+            203,
+            290,
+            122,
+            212,
+            187
+          ]
+        },
+        {
+          "query": "Analyze healthcare performance by identifying utilization trends to assess resource efficiency, examining detailed consolidated health records of patients to understand their medical history, retrieving diagnostic tools to enhance consultation effectiveness, summarizing statistical data on insurance claims to evaluate claims handling efficiency, verifying the coverage details of a specific insurance policy for service alignment, and submitting a new insurance claim based on recent treatments using the gathered insights.",
+          "solution": [
+            "GET /analytics/trends",
+            "GET /patients/{id}/records",
+            "GET /consultation-tools",
+            "GET /analytics/claim-statistics",
+            "GET /policies/{policy_id}/coverage",
+            "POST /claims/submit"
+          ],
+          "retrieved": [
+            "GET /analytics/trends",
+            "GET /patients/{id}/records",
+            "GET /patients/{patient_id}/history",
+            "GET /policies",
+            "GET /readings"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 854,
+          "chunk_tokens": [
+            180,
+            290,
+            111,
+            152,
+            121
+          ]
+        },
+        {
+          "query": "Retrieve the list of all registered patients to identify individuals requiring specific medical supplies, analyze inventory levels to prioritize restocking of those items, update the stock quantities for critical supplies, and review active restocking alerts to address any immediate issues.",
+          "solution": [
+            "GET /patients",
+            "POST /inventory/update",
+            "GET /alerts"
+          ],
+          "retrieved": [
+            "GET /alerts",
+            "GET /inventory",
+            "GET /patients",
+            "POST /alerts/dismiss"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.5,
+          "token": 725,
+          "chunk_tokens": [
+            176,
+            187,
+            118,
+            148,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "name": "financials",
+      "measurements": {
+        "recall": 0.4,
+        "precision": 0.32,
+        "f1": 0.35555555555555557,
+        "token": 667.9
+      },
+      "entries": [
+        {
+          "query": "Please provide insights regarding the currently scheduled financial events, assess the risk profile of my portfolio with ID 98765, and also remove the insurance policy with ID 54321 from my account.",
+          "solution": [
+            "DELETE /policies/{policyId}",
+            "POST /risk/assessment",
+            "GET /financial-calendar"
+          ],
+          "retrieved": [
+            "DELETE /portfolio/remove",
+            "GET /alerts/thresholds",
+            "GET /claims/{claimId}",
+            "GET /performance/portfolio",
+            "POST /risk/assessment"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "token": 696,
+          "chunk_tokens": [
+            153,
+            140,
+            103,
+            120,
+            180
+          ]
+        },
+        {
+          "query": "Submit my mortgage application with ID 12345 for review, analyze the stock prices for symbols AAPL and TSLA, provide a summarized report of my portfolio performance for ID 98765, retrieve any scheduled financial events, check the status of my mortgage application with ID 12345, and list the alert thresholds for portfolio ID 98765.",
+          "solution": [
+            "POST /applications/{id}/submit",
+            "GET /financial-calendar",
+            "GET /applications/{id}/status",
+            "GET /alerts/thresholds",
+            "GET /stock-prices",
+            "GET /reports/summary"
+          ],
+          "retrieved": [
+            "DELETE /applications/{id}",
+            "GET /alerts/thresholds",
+            "GET /applications/{id}",
+            "POST /applications/{id}/submit",
+            "PUT /applications/{id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 624,
+          "chunk_tokens": [
+            151,
+            95,
+            153,
+            102,
+            123
+          ]
+        },
+        {
+          "query": "Provide the latest foreign exchange rates alongside any upcoming important financial events or dates.",
+          "solution": [
+            "GET /financial-calendar",
+            "GET /exchange-rates"
+          ],
+          "retrieved": [
+            "GET /exchange-rates",
+            "GET /exchange/rates",
+            "GET /financial-calendar",
+            "GET /market-news",
+            "GET /market-trends"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 605,
+          "chunk_tokens": [
+            100,
+            136,
+            88,
+            228,
+            53
+          ]
+        },
+        {
+          "query": "I want to assess the risks related to my portfolio, provide feedback regarding the portfolio management experience, access the latest market indices, review the transaction history of a specific bank account within a certain date range, and delete an unused bank account from my profile.",
+          "solution": [
+            "GET /indices",
+            "POST /feedback",
+            "GET /account/transactions",
+            "DELETE /account/remove",
+            "POST /risk/assessment"
+          ],
+          "retrieved": [
+            "DELETE /portfolio/remove",
+            "GET /market-trends",
+            "GET /reports/summary",
+            "POST /portfolio/analyze",
+            "POST /risk/assessment"
+          ],
+          "recall": 0.2,
+          "precision": 0.2,
+          "token": 572,
+          "chunk_tokens": [
+            103,
+            191,
+            140,
+            85,
+            53
+          ]
+        },
+        {
+          "query": "I want to subscribe to stock price alerts for a specific threshold increase, deposit funds into my savings account, delete my mortgage application with ID 56789, and fetch the latest foreign exchange rates.",
+          "solution": [
+            "POST /alerts/subscribe",
+            "POST /savings/deposit",
+            "DELETE /applications/{id}",
+            "GET /exchange/rates"
+          ],
+          "retrieved": [
+            "GET /alerts/thresholds",
+            "GET /applications/{id}",
+            "POST /alerts/subscribe",
+            "POST /applications/{id}/submit",
+            "PUT /applications/{id}"
+          ],
+          "recall": 0.25,
+          "precision": 0.2,
+          "token": 728,
+          "chunk_tokens": [
+            206,
+            151,
+            153,
+            123,
+            95
+          ]
+        },
+        {
+          "query": "I recently deposited funds into my savings account and would like to share feedback regarding the user experience with the deposit process. Additionally, I request the deletion of an outdated mortgage application and a detailed review of my current insurance coverage across all active policies. Please ensure the deposit transaction is successfully processed before proceeding.",
+          "solution": [
+            "POST /feedback",
+            "GET /coverage",
+            "DELETE /applications/{id}",
+            "POST /savings/deposit"
+          ],
+          "retrieved": [
+            "DELETE /account/remove",
+            "DELETE /policies/{policyId}",
+            "GET /applications/{id}/status",
+            "POST /applications",
+            "POST /claims"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 726,
+          "chunk_tokens": [
+            288,
+            131,
+            102,
+            96,
+            109
+          ]
+        },
+        {
+          "query": "Please provide a detailed summary of my current insurance coverage, and also inform me about the available balance in my primary bank account.",
+          "solution": [
+            "GET /coverage",
+            "GET /account/balance"
+          ],
+          "retrieved": [
+            "DELETE /account/remove",
+            "GET /account/balance",
+            "GET /coverage",
+            "POST /claims",
+            "POST /policies/{policyId}/renew"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 515,
+          "chunk_tokens": [
+            131,
+            72,
+            96,
+            107,
+            109
+          ]
+        },
+        {
+          "query": "Compare my portfolio with multiple benchmarks to evaluate its relative performance, update the details of a specific mortgage application using its ID, retrieve the latest prices for key traded commodities, delete an outdated mortgage application by its unique ID, and analyze the trends in the current market for potential investment opportunities.",
+          "solution": [
+            "GET /benchmarks/compare",
+            "PUT /applications/{id}",
+            "GET /commodities-prices",
+            "DELETE /applications/{id}",
+            "GET /market-trends"
+          ],
+          "retrieved": [
+            "GET /benchmarks/compare",
+            "GET /market-trends",
+            "POST /applications/{id}/submit",
+            "POST /portfolio/analyze",
+            "PUT /applications/{id}"
+          ],
+          "recall": 0.6,
+          "precision": 0.6,
+          "token": 620,
+          "chunk_tokens": [
+            53,
+            151,
+            95,
+            130,
+            191
+          ]
+        },
+        {
+          "query": "I would like to upload the necessary documents for my loan application process, submit a new mortgage application with my financial details, remove an outdated application from the system using its ID, set a stock price alert for a specific threshold, review the details of a particular insurance policy, initiate a transfer of funds between my accounts with the required details, and review the coverage details of all my active insurance policies.",
+          "solution": [
+            "GET /users/{id}/documents",
+            "POST /applications",
+            "DELETE /applications/{id}",
+            "POST /alerts/subscribe",
+            "GET /policies/{policyId}",
+            "POST /account/transfer",
+            "GET /coverage"
+          ],
+          "retrieved": [
+            "GET /applications/{id}",
+            "GET /users/{id}/documents",
+            "POST /applications",
+            "POST /users/{id}/documents",
+            "PUT /applications/{id}"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.4,
+          "token": 859,
+          "chunk_tokens": [
+            138,
+            159,
+            151,
+            123,
+            288
+          ]
+        },
+        {
+          "query": "Compare my portfolio performance with multiple benchmarks for a detailed relative analysis and configure alerts for specific metrics like volatility and return thresholds to monitor the portfolio effectively.",
+          "solution": [
+            "GET /benchmarks/compare",
+            "POST /alerts/configure"
+          ],
+          "retrieved": [
+            "GET /benchmarks/compare",
+            "GET /market-trends",
+            "GET /performance/portfolio",
+            "POST /alerts/configure",
+            "POST /portfolio/analyze"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 734,
+          "chunk_tokens": [
+            191,
+            130,
+            180,
+            180,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "name": "information technology",
+      "measurements": {
+        "recall": 0.34,
+        "precision": 0.3541666666666667,
+        "f1": 0.34693877551020413,
+        "token": 587.1
+      },
+      "entries": [
+        {
+          "query": "Log a new cybersecurity threat with details such as type, severity, and description. Then, retrieve the updated list of all logged threats. Use compliance reports to evaluate whether newly logged or existing threats are tied to non-compliant IT assets. Finally, fetch real-time tracking data of assets to identify any potential association with logged threats.",
+          "solution": [
+            "GET /threats",
+            "POST /threats",
+            "GET /compliance/reports",
+            "GET /tracking/assets"
+          ],
+          "retrieved": [
+            "GET /data/auditlogs",
+            "GET /threats",
+            "POST /alerts",
+            "POST /reports/generate",
+            "POST /threats"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 599,
+          "chunk_tokens": [
+            120,
+            152,
+            135,
+            90,
+            102
+          ]
+        },
+        {
+          "query": "Enable a hook to trigger automatic alerts for cybersecurity threats. Retrieve all threats to ensure the hook action has triggered relevant alerts, identify any associated software vulnerabilities tied to the listed threats, update specific alert rules based on identified conditions and delete those no longer necessary. Finally, generate compliance reports to ensure regulatory measures are satisfied for the updated alerts and software associations.",
+          "solution": [
+            "POST /trigger-hook",
+            "GET /threats",
+            "GET /software",
+            "DELETE /alerts/{alert_id}",
+            "PUT /alerts/{alert_id}",
+            "GET /compliance/reports"
+          ],
+          "retrieved": [
+            "GET /alerts",
+            "GET /threats",
+            "POST /alerts",
+            "POST /threats"
+          ],
+          "recall": 0.16666666666666666,
+          "precision": 0.25,
+          "token": 765,
+          "chunk_tokens": [
+            102,
+            120,
+            152,
+            167,
+            224
+          ]
+        },
+        {
+          "query": "Retrieve the optimization strategies available for scaling operations and fetch the detailed configuration of a specific resource identified by its ID. Validate the deployment configuration details to ensure accuracy before proceeding. Validate the backup integrity of this resource by analyzing its logs, then trigger an automatic scaling hook and validate its operations. Finally, monitor the logs for any anomalies observed during the scaling process.",
+          "solution": [
+            "GET /optimization-strategies",
+            "GET /resources/{id}",
+            "POST /data/validate",
+            "POST /trigger-hook",
+            "POST /validate",
+            "GET /logs"
+          ],
+          "retrieved": [
+            "GET /optimization-strategies",
+            "GET /settings",
+            "POST /data/configure",
+            "POST /validate",
+            "PUT /resources/{id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 546,
+          "chunk_tokens": [
+            85,
+            151,
+            85,
+            105,
+            120
+          ]
+        },
+        {
+          "query": "Update an existing alert rule to align with the latest security requirements, validate the operational status of the data backup system to ensure it is functioning correctly, and retrieve the list of all current cloud resources. Finally, initiate a scaling operation for a specific resource to enhance its performance under the updated conditions.",
+          "solution": [
+            "PUT /alerts/{alert_id}",
+            "GET /data/status",
+            "GET /resources",
+            "POST /resources/{id}/scale"
+          ],
+          "retrieved": [
+            "GET /alerts",
+            "POST /alerts",
+            "POST /data/restore",
+            "POST /data/validate"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 682,
+          "chunk_tokens": [
+            102,
+            167,
+            82,
+            224,
+            107
+          ]
+        },
+        {
+          "query": "Update the details of a specific IT equipment to include its latest operational status, then modify the integration settings for associated external systems to enhance its functionality. Proceed to adjust the configuration of a specific cloud resource to optimize its performance. Retrieve the updated details of the IT equipment to confirm the changes, enable an automated deployment hook to streamline future processes, update the operational status of a monitored system to reflect its active state, and finally, fetch the audit logs to ensure all actions are properly recorded.",
+          "solution": [
+            "PUT /equipment/{id}",
+            "PUT /integration",
+            "PUT /resources/{id}",
+            "GET /equipment/{id}",
+            "POST /trigger-hook",
+            "PUT /systems/{system_id}/status",
+            "GET /data/auditlogs"
+          ],
+          "retrieved": [
+            "DELETE /equipment/{id}",
+            "GET /data/auditlogs",
+            "GET /settings",
+            "POST /equipment",
+            "PUT /integration"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.4,
+          "token": 572,
+          "chunk_tokens": [
+            165,
+            105,
+            90,
+            107,
+            105
+          ]
+        },
+        {
+          "query": "Find optimization strategies for scaling cloud resources effectively, retrieve detailed information about a specific IT equipment using its ID to evaluate compatibility with selected strategies, and analyze existing backups to assess the feasibility of implementing the chosen strategy without risking data security.",
+          "solution": [
+            "GET /optimization-strategies",
+            "GET /equipment/{id}",
+            "GET /data/backups"
+          ],
+          "retrieved": [
+            "GET /optimization-strategies",
+            "GET /resources",
+            "POST /data/configure",
+            "POST /resources",
+            "PUT /resources/{id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "token": 509,
+          "chunk_tokens": [
+            85,
+            106,
+            82,
+            85,
+            151
+          ]
+        },
+        {
+          "query": "Identify all IT equipment in the inventory that might be susceptible to cybersecurity threats. Review the list of current threats to determine potential vulnerabilities or risks linked to these equipment. If new vulnerabilities are identified, add corresponding software patches or updates to mitigate risks. Retrieve the updated list of installed software to ensure all necessary patches are applied. Analyze all cloud resources to confirm their compatibility with the updated software and equipment. Use optimization strategies to enhance resource scaling, ensuring effective performance under the updated conditions. Finally, use real-time tracking data to verify that all equipment, software, and resources are operating correctly without any anomalies.",
+          "solution": [
+            "GET /tracking/assets",
+            "GET /software",
+            "GET /resources",
+            "GET /optimization-strategies",
+            "POST /software",
+            "GET /threats",
+            "GET /equipment"
+          ],
+          "retrieved": [
+            "GET /equipment",
+            "GET /resources",
+            "GET /threats",
+            "POST /equipment",
+            "POST /threats"
+          ],
+          "recall": 0.42857142857142855,
+          "precision": 0.6,
+          "token": 543,
+          "chunk_tokens": [
+            152,
+            105,
+            84,
+            120,
+            82
+          ]
+        },
+        {
+          "query": "Retrieve the details of a specific IT equipment by its ID, then add new software to the inventory that can integrate with the equipment to improve its capabilities. Finally, generate a report to evaluate the overall inventory performance and ensure compliance after these changes.",
+          "solution": [
+            "GET /reports",
+            "POST /software",
+            "GET /equipment/{id}"
+          ],
+          "retrieved": [
+            "DELETE /equipment/{id}",
+            "GET /equipment",
+            "GET /equipment/{id}",
+            "POST /equipment",
+            "PUT /equipment/{id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "token": 560,
+          "chunk_tokens": [
+            105,
+            107,
+            137,
+            84,
+            127
+          ]
+        },
+        {
+          "query": "Validate the configuration details of an upcoming backup to ensure integrity and avoid issues. Update the configuration settings to optimize the backup process based on the validation results. Delete any outdated IT equipment records no longer needed to maintain an accurate inventory. Remove unnecessary alerts linked to the deleted equipment to streamline monitoring. Finally, fetch the deployment system settings for ensuring alignment with updated configurations and operations.",
+          "solution": [
+            "GET /settings",
+            "POST /data/validate",
+            "DELETE /equipment/{id}",
+            "POST /data/configure",
+            "DELETE /alerts/{alert_id}"
+          ],
+          "retrieved": [
+            "POST /data/backup",
+            "POST /data/configure",
+            "POST /data/restore",
+            "POST /data/validate",
+            "POST /validate"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 502,
+          "chunk_tokens": [
+            85,
+            82,
+            107,
+            120,
+            108
+          ]
+        },
+        {
+          "query": "Update the integration settings of a system to improve its compatibility with deployment processes. Retrieve the current deployment system settings to align configurations accordingly. Identify any unnecessary rollback processes and delete them to streamline operations. Verify the updated integrations by fetching the current list of installed software. Finally, review active alerts to ensure none are linked to outdated configurations or systems.",
+          "solution": [
+            "DELETE /rollback",
+            "GET /settings",
+            "PUT /integration",
+            "GET /software",
+            "GET /alerts"
+          ],
+          "retrieved": [
+            "DELETE /rollback",
+            "GET /config/settings",
+            "GET /settings",
+            "POST /validate",
+            "PUT /integration"
+          ],
+          "recall": 0.6,
+          "precision": 0.6,
+          "token": 593,
+          "chunk_tokens": [
+            105,
+            165,
+            116,
+            120,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "name": "communication services",
+      "measurements": {
+        "recall": 0.34545454545454546,
+        "precision": 0.38,
+        "f1": 0.3619047619047619,
+        "token": 816.8
+      },
+      "entries": [
+        {
+          "query": "Update an existing customer feedback entry by modifying its content and metadata, customize the feedback analysis process by focusing on specific criteria, upload a new video with its title and description, submit a manual recommendation for testing a specific scenario, and verify the platform's health status to ensure all processes are functioning correctly.",
+          "solution": [
+            "PUT /feedbacks/{feedbackId}",
+            "GET /platform/health",
+            "POST /manual/recommendation",
+            "POST /video/upload",
+            "POST /analysis/customize"
+          ],
+          "retrieved": [
+            "GET /feedbacks/{feedbackId}",
+            "GET /insights/trends",
+            "POST /analysis/customize",
+            "POST /feedbacks",
+            "PUT /feedbacks/{feedbackId}"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 1111,
+          "chunk_tokens": [
+            278,
+            289,
+            128,
+            263,
+            153
+          ]
+        },
+        {
+          "query": "Retrieve the history of all recent calls, update the user's alert settings to enable notifications for usage changes, fetch the details of a specific customer feedback entry, submit a new feedback entry for analysis, log a user's recent viewing activity, and conclude an active live session by providing the session ID.",
+          "solution": [
+            "GET /calls/history",
+            "PUT /alerts/settings",
+            "GET /feedbacks/{feedbackId}",
+            "POST /feedbacks",
+            "POST /history/view",
+            "POST /live/{sessionID}/end"
+          ],
+          "retrieved": [
+            "GET /calls/history",
+            "GET /insights/trends",
+            "GET /notifications",
+            "POST /live/{sessionID}/end",
+            "PUT /alerts/settings"
+          ],
+          "recall": 0.5,
+          "precision": 0.6,
+          "token": 654,
+          "chunk_tokens": [
+            130,
+            103,
+            128,
+            96,
+            197
+          ]
+        },
+        {
+          "query": "Retrieve the streaming URL for a specific video by providing its ID, search for feedback entries based on specific keywords and date range, fetch the user's current preferences for recommendations, initiate a payment for a pending invoice, send a new encrypted message to a specified recipient, reply to an existing encrypted message using its message ID, and request the deletion of the user's account data including all associated history.",
+          "solution": [
+            "GET /video/{videoID}/streamingUrl",
+            "GET /feedbacks/search",
+            "GET /user/preferences",
+            "POST /payments",
+            "POST /messages/reply",
+            "POST /messages/send",
+            "DELETE /account/data"
+          ],
+          "retrieved": [
+            "DELETE /video/{videoID}",
+            "GET /video/{videoID}/streamingUrl",
+            "POST /live/start",
+            "POST /video/upload",
+            "PUT /video/{videoID}/advertisement"
+          ],
+          "recall": 0.14285714285714285,
+          "precision": 0.2,
+          "token": 733,
+          "chunk_tokens": [
+            152,
+            168,
+            93,
+            101,
+            219
+          ]
+        },
+        {
+          "query": "Start a live video session to showcase a product launch, upload a promotional video with the necessary metadata, analyze viewer engagement during the live session, retrieve customer trends in feedback related to the product category, customize the analysis process to focus specifically on this product line, retrieve user preferences to tailor live announcements effectively, initiate a secure call for feedback with key customers, and download a comprehensive report on feedback insights for post-event analysis.",
+          "solution": [
+            "POST /analysis/customize",
+            "POST /live/start",
+            "POST /video/upload",
+            "GET /export/reports",
+            "GET /user/preferences",
+            "GET /insights/trends",
+            "POST /calls/start",
+            "GET /analytics/engagement"
+          ],
+          "retrieved": [
+            "GET /analytics/viewership",
+            "GET /insights/trends",
+            "PATCH /live/{sessionID}/advertisement",
+            "POST /feedbacks",
+            "PUT /feedbacks/{feedbackId}"
+          ],
+          "recall": 0.125,
+          "precision": 0.2,
+          "token": 999,
+          "chunk_tokens": [
+            128,
+            278,
+            289,
+            142,
+            162
+          ]
+        },
+        {
+          "query": "Initiate a secure call with a customer to discuss billing queries, check the user's current preference settings to tailor the call effectively, submit the query details regarding discrepancies in the billing statement, and retrieve the customer support contact information for further assistance if needed.",
+          "solution": [
+            "POST /calls/start",
+            "GET /user/preferences",
+            "POST /communication/queries",
+            "GET /support/contacts"
+          ],
+          "retrieved": [
+            "GET /insights/concerns",
+            "GET /support/contacts",
+            "POST /feedback",
+            "POST /feedbacks",
+            "PUT /alerts/settings"
+          ],
+          "recall": 0.25,
+          "precision": 0.2,
+          "token": 730,
+          "chunk_tokens": [
+            95,
+            123,
+            93,
+            289,
+            130
+          ]
+        },
+        {
+          "query": "Generate a detailed report containing metadata of all available videos, retrieve the streaming URL for a specific video to verify its accessibility, find similar content based on a given video ID to identify related topics, initiate a secure call with a client to discuss the video recommendations, retrieve contact details of customer support for further assistance if needed, and finally download a comprehensive report summarizing all the findings.",
+          "solution": [
+            "GET /content/similar/{id}",
+            "GET /video/{videoID}/streamingUrl",
+            "GET /support/contacts",
+            "POST /calls/start",
+            "GET /export/reports",
+            "GET /video/metadata"
+          ],
+          "retrieved": [
+            "DELETE /video/{videoID}",
+            "GET /video/metadata",
+            "GET /video/{videoID}/streamingUrl",
+            "POST /video/upload",
+            "PUT /video/{videoID}/advertisement"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 782,
+          "chunk_tokens": [
+            152,
+            142,
+            168,
+            219,
+            101
+          ]
+        },
+        {
+          "query": "Retrieve the list of encrypted messages received by the user, check the user's current privacy and app settings to ensure compliance, get an overview of the account including billing and usage summary, update the feedback content from a particular customer based on their feedback ID, fetch metadata about all available videos in the system, customize the feedback analysis process to emphasize sentiment toward newly launched video content, and submit new feedback regarding the user experience with viewing these videos.",
+          "solution": [
+            "GET /messages/received",
+            "GET /user/settings",
+            "GET /overview",
+            "PUT /feedbacks/{feedbackId}",
+            "GET /video/metadata",
+            "POST /analysis/customize",
+            "POST /feedbacks"
+          ],
+          "retrieved": [
+            "GET /feedbacks/{feedbackId}",
+            "GET /insights/trends",
+            "GET /messages/received",
+            "POST /feedbacks",
+            "PUT /feedbacks/{feedbackId}"
+          ],
+          "recall": 0.42857142857142855,
+          "precision": 0.6,
+          "token": 1148,
+          "chunk_tokens": [
+            278,
+            263,
+            190,
+            128,
+            289
+          ]
+        },
+        {
+          "query": "Initiate a payment for an outstanding invoice, retrieve the user's current preferences to tailor a payment notification, verify the platform's operational health before proceeding, conclude a live session after handling payment-related queries, and download a comprehensive report summarizing the transaction and session details for record-keeping.",
+          "solution": [
+            "POST /live/{sessionID}/end",
+            "GET /export/reports",
+            "GET /platform/health",
+            "POST /payments",
+            "GET /user/preferences"
+          ],
+          "retrieved": [
+            "GET /notifications",
+            "GET /platform/health",
+            "POST /feedback",
+            "POST /payments",
+            "PUT /alerts/settings"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 600,
+          "chunk_tokens": [
+            136,
+            130,
+            108,
+            123,
+            103
+          ]
+        },
+        {
+          "query": "Update the alert settings to enable notifications for billing changes, retrieve an overview of the user's account including usage and billing summary, generate new encryption keys for secure communications, and fetch the user\u2019s current privacy and application settings to ensure proper configuration for seamless service usage.",
+          "solution": [
+            "GET /user/settings",
+            "PUT /alerts/settings",
+            "POST /user/encrypt-keys",
+            "GET /overview"
+          ],
+          "retrieved": [
+            "GET /billing/history",
+            "GET /notifications",
+            "GET /user/settings",
+            "POST /feedback",
+            "PUT /alerts/settings"
+          ],
+          "recall": 0.5,
+          "precision": 0.4,
+          "token": 601,
+          "chunk_tokens": [
+            130,
+            103,
+            133,
+            112,
+            123
+          ]
+        },
+        {
+          "query": "Submit a new video along with its title and description, initiate a payment for a recently issued invoice, and log the video viewing activity of a user to track their engagement.",
+          "solution": [
+            "POST /video/upload",
+            "POST /payments",
+            "POST /history/view"
+          ],
+          "retrieved": [
+            "DELETE /video/{videoID}",
+            "POST /content/feedback",
+            "POST /payments",
+            "POST /video/upload",
+            "PUT /video/{videoID}/advertisement"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 810,
+          "chunk_tokens": [
+            101,
+            219,
+            136,
+            168,
+            186
+          ]
+        }
+      ]
+    },
+    {
+      "name": "utilities",
+      "measurements": {
+        "recall": 0.3090909090909091,
+        "precision": 0.34,
+        "f1": 0.32380952380952377,
+        "token": 892.1
+      },
+      "entries": [
+        {
+          "query": "Analyze raw sensor data for a specified time range alongside efficiency metrics, evaluate regional configuration settings, and generate custom gas consumption forecasts for the given period.",
+          "solution": [
+            "GET /sensor-data",
+            "POST /forecast",
+            "GET /regions/config",
+            "GET /efficiency/metrics"
+          ],
+          "retrieved": [
+            "GET /efficiency/metrics",
+            "GET /forecast",
+            "GET /sensor-data",
+            "POST /forecast",
+            "POST /leak-detections/analyze"
+          ],
+          "recall": 0.75,
+          "precision": 0.6,
+          "token": 1041,
+          "chunk_tokens": [
+            122,
+            156,
+            250,
+            300,
+            213
+          ]
+        },
+        {
+          "query": "Gather real-time electricity demand data, analyze and adjust the power distribution strategy for specified regions, review the configuration of a specific billing template, generate actionable energy-saving recommendations for critical regions, notify repair teams of these high-priority recommendations, and remove inactive distribution points from the monitoring system.",
+          "solution": [
+            "POST /alerts/notifications",
+            "PUT /adjust-distribution",
+            "POST /recommendations/generate",
+            "GET /billing/{template_id}",
+            "GET /realtime-demand",
+            "DELETE /distribution-points/{id}",
+            "GET /distribution-points"
+          ],
+          "retrieved": [
+            "GET /forecast-patterns",
+            "POST /allocate-resources",
+            "POST /recommendations/generate",
+            "PUT /adjust-distribution",
+            "PUT /supply/balance"
+          ],
+          "recall": 0.2857142857142857,
+          "precision": 0.4,
+          "token": 935,
+          "chunk_tokens": [
+            188,
+            167,
+            238,
+            172,
+            170
+          ]
+        },
+        {
+          "query": "Report a grid incident in a specified region with detailed incident data, forecast gas consumption for the impacted region to anticipate resource needs, and adjust the gas distribution network to mitigate the effects of the incident while ensuring efficient supply.",
+          "solution": [
+            "POST /incident-response",
+            "GET /forecast",
+            "POST /distribution/manipulate"
+          ],
+          "retrieved": [
+            "GET /distribution/status",
+            "GET /efficiency/metrics",
+            "POST /distribution/manipulate",
+            "POST /incident-response",
+            "POST /leak-detections/analyze"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 838,
+          "chunk_tokens": [
+            158,
+            172,
+            250,
+            136,
+            122
+          ]
+        },
+        {
+          "query": "Retrieve energy-saving recommendations already available for a specific client, analyze historical energy output data to identify trends in energy production, evaluate system efficiency metrics to highlight potential improvements, examine the billing template associated with the client for review and cost adjustments, review the severity and analysis details of a specific water leak detection to assess its operational impact, and adjust the gas supply allocation plan to ensure efficiency and balance based on these findings.",
+          "solution": [
+            "GET /clients/{client_id}/recommendations",
+            "GET /efficiency/metrics",
+            "GET /energy-output/history",
+            "GET /leak-detections/{id}",
+            "PUT /supply/balance",
+            "GET /billing/{template_id}"
+          ],
+          "retrieved": [
+            "GET /analysis/overview",
+            "GET /analytics/reports",
+            "POST /energy-patterns",
+            "POST /leak-detections/analyze",
+            "POST /recommendations/generate"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 934,
+          "chunk_tokens": [
+            172,
+            250,
+            50,
+            286,
+            176
+          ]
+        },
+        {
+          "query": "Create a new billing template to streamline invoicing, configure alerts to monitor unusual utility usage patterns, retrieve energy output forecasts to anticipate future demand, evaluate the efficiency of the power grid system using recent performance data, check the live status of current resource distribution across the network, and dynamically allocate resources to high-priority zones based on these assessments.",
+          "solution": [
+            "POST /billing/templates",
+            "POST /alerts",
+            "GET /energy-output/forecast",
+            "GET /efficiency-reports",
+            "GET /distribution/status",
+            "POST /allocate-resources"
+          ],
+          "retrieved": [
+            "GET /analysis/overview",
+            "GET /forecast-patterns",
+            "POST /allocate-resources",
+            "POST /billing/templates",
+            "PUT /billing/{template_id}"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 990,
+          "chunk_tokens": [
+            181,
+            167,
+            238,
+            228,
+            176
+          ]
+        },
+        {
+          "query": "Adjust the supply allocation for a specific region to optimize resource distribution, retrieve the current distribution status to ensure real-time monitoring, fetch the performance metrics of solar panels to assess energy output and efficiency, review renewable energy production metrics to evaluate the contributions of alternative energy sources, initiate adjustments in the gas distribution network to balance supply-demand dynamics, and update an existing billing template to reflect changes in resource allocation costs.",
+          "solution": [
+            "PUT /supply/balance",
+            "GET /distribution/status",
+            "GET /performance/solar-panels",
+            "GET /renewables-status",
+            "POST /distribution/manipulate",
+            "PUT /billing/{template_id}"
+          ],
+          "retrieved": [
+            "GET /efficiency/metrics",
+            "GET /supply/balance",
+            "POST /allocate-resources",
+            "PUT /adjust-distribution",
+            "PUT /supply/balance"
+          ],
+          "recall": 0.16666666666666666,
+          "precision": 0.2,
+          "token": 907,
+          "chunk_tokens": [
+            170,
+            122,
+            188,
+            189,
+            238
+          ]
+        },
+        {
+          "query": "Optimize the energy usage in high-demand zones by dynamically allocating resources, identify surges through real-time electricity demand data, configure alerts for future unusual patterns, generate targeted energy-saving suggestions based on data insights, forecast utility consumption trends, and reset manual overrides in the system to ensure automation.",
+          "solution": [
+            "DELETE /override-settings",
+            "GET /realtime-demand",
+            "POST /forecast",
+            "POST /recommendations/generate",
+            "POST /alerts",
+            "PUT /adjust-distribution"
+          ],
+          "retrieved": [
+            "GET /forecast-patterns",
+            "PATCH /update-thresholds",
+            "POST /allocate-resources",
+            "POST /recommendations/generate",
+            "PUT /adjust-distribution"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 908,
+          "chunk_tokens": [
+            238,
+            188,
+            167,
+            172,
+            143
+          ]
+        },
+        {
+          "query": "Analyze recent leak detection data to identify potential patterns, optimize solar panel performance by reviewing their metrics, update demand thresholds to prevent electricity surges during peak scenarios, evaluate the efficiency of the distribution system to identify gaps, and retrieve the real-time status of resources distributed across the network to ensure balanced operations.",
+          "solution": [
+            "GET /distribution/status",
+            "GET /efficiency/metrics",
+            "GET /performance/solar-panels",
+            "POST /leak-detections/analyze",
+            "PATCH /update-thresholds"
+          ],
+          "retrieved": [
+            "GET /analytics/reports",
+            "GET /leak-detections",
+            "GET /performance/solar-panels",
+            "POST /leak-detections/analyze",
+            "POST /maintenance/schedule"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 765,
+          "chunk_tokens": [
+            250,
+            50,
+            118,
+            208,
+            139
+          ]
+        },
+        {
+          "query": "Evaluate the efficiency metrics of the energy distribution system, analyze the metrics based on submitted parameters for detailed insights, update an existing billing template to reflect changes in cost structures influenced by resource efficiency, retrieve raw sensor data to validate the collected metrics, check the alert configuration for any relevant threshold notifications, allocate additional resources to zones showing inefficiency, examine renewable energy production to understand contributions to the grid, and configure new alerts based on the findings to monitor future performance anomalies.",
+          "solution": [
+            "GET /efficiency/metrics",
+            "POST /efficiency/metrics",
+            "PUT /billing/{template_id}",
+            "GET /sensor-data",
+            "GET /alerts/{alert_id}",
+            "POST /allocate-resources",
+            "GET /renewables-status",
+            "POST /alerts"
+          ],
+          "retrieved": [
+            "GET /efficiency/metrics",
+            "GET /performance/solar-panels",
+            "POST /efficiency/metrics",
+            "POST /leak-detections/analyze",
+            "POST /recommendations/generate"
+          ],
+          "recall": 0.25,
+          "precision": 0.4,
+          "token": 831,
+          "chunk_tokens": [
+            118,
+            122,
+            250,
+            172,
+            169
+          ]
+        },
+        {
+          "query": "Notify the repair crew about critical renewable energy zones requiring immediate attention, update the monitoring configuration of a specific distribution point to enhance operational efficiency, modify the regional configuration settings to align with renewable energy contributions, retrieve renewable energy production data to evaluate solar, wind, and hydroelectric outputs, and examine the configuration details of monitored regions to ensure proper alignment with system requirements.",
+          "solution": [
+            "POST /alerts/notifications",
+            "PUT /distribution-points/{id}",
+            "PUT /regions/config",
+            "GET /renewables-status"
+          ],
+          "retrieved": [
+            "GET /forecast-patterns",
+            "GET /regions/config",
+            "GET /zones-status",
+            "PUT /adjust-distribution",
+            "PUT /regions/config"
+          ],
+          "recall": 0.25,
+          "precision": 0.2,
+          "token": 772,
+          "chunk_tokens": [
+            106,
+            188,
+            152,
+            167,
+            159
+          ]
+        }
+      ]
+    },
+    {
+      "name": "real estate",
+      "measurements": {
+        "recall": 0.3958333333333333,
+        "precision": 0.3958333333333333,
+        "f1": 0.3958333333333333,
+        "token": 883.2
+      },
+      "entries": [
+        {
+          "query": "Find the estimated valuation of a property located in San Francisco with three bedrooms and two bathrooms, retrieve all reviews for an agent with ID \"agent123\", and check the outstanding payments of a tenant with ID \"tenant456\".",
+          "solution": [
+            "GET /properties/valuation",
+            "GET /reviews/{agentId}",
+            "GET /payments/outstanding/{tenantId}"
+          ],
+          "retrieved": [
+            "GET /payments/outstanding/{tenantId}",
+            "GET /properties/history",
+            "GET /properties/valuation",
+            "POST /reviews",
+            "POST /tenant/register"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 1020,
+          "chunk_tokens": [
+            367,
+            204,
+            155,
+            105,
+            189
+          ]
+        },
+        {
+          "query": "Add a new property listing in Seattle, retrieve its estimated valuation, find properties similar to it, update its details to include additional amenities, save a search for similar properties, and finally remove the listing from the platform without retrieving unrelated property listings.",
+          "solution": [
+            "GET /properties/similar",
+            "POST /properties/add",
+            "PUT /properties/update",
+            "DELETE /properties/remove",
+            "POST /search-saved",
+            "GET /properties/valuation"
+          ],
+          "retrieved": [
+            "DELETE /properties/{propertyId}",
+            "GET /properties",
+            "GET /properties/{property_id}",
+            "POST /properties"
+          ],
+          "recall": 0.0,
+          "precision": 0.0,
+          "token": 524,
+          "chunk_tokens": [
+            120,
+            113,
+            79,
+            95,
+            117
+          ]
+        },
+        {
+          "query": "Update the information of a real estate agent with ID \"agent789\", calculate the amortization schedule for a loan amount of $500,000 with an interest rate of 4.5% over a tenure of 30 years, and remove a property listing with the ID \"property123\".",
+          "solution": [
+            "DELETE /properties/{propertyId}",
+            "PUT /agents/{agentId}",
+            "GET /amortization-schedule"
+          ],
+          "retrieved": [
+            "GET /amortization-schedule",
+            "GET /properties/history",
+            "GET /recommendations",
+            "POST /agents",
+            "PUT /agents/{agentId}"
+          ],
+          "recall": 0.6666666666666666,
+          "precision": 0.4,
+          "token": 857,
+          "chunk_tokens": [
+            317,
+            130,
+            108,
+            147,
+            155
+          ]
+        },
+        {
+          "query": "Develop a loan repayment plan tailored to a $300,000 loan, analyze the affordability of a property valued at $350,000 for a user with an annual income of $90,000, estimate the value of a property in Los Angeles, identify properties similar to it, and schedule a maintenance task for one of the similar properties.",
+          "solution": [
+            "POST /loan-plan-builder",
+            "POST /evaluate-affordability",
+            "POST /scheduling/confirm",
+            "GET /property-value-estimate",
+            "GET /properties/similar"
+          ],
+          "retrieved": [
+            "GET /amortization-schedule",
+            "POST /calculate-payment",
+            "POST /compare-loans",
+            "POST /evaluate-affordability",
+            "POST /loan-plan-builder"
+          ],
+          "recall": 0.4,
+          "precision": 0.4,
+          "token": 1298,
+          "chunk_tokens": [
+            207,
+            230,
+            317,
+            229,
+            315
+          ]
+        },
+        {
+          "query": "Compare the attributes and features of three properties located in Miami, identify agents specializing in luxury homes in the area, add a new property listing in the same location, update its description and price after initial submission, save the search criteria for similar luxury properties in Miami, and display a list of all properties available in the city for potential buyers.",
+          "solution": [
+            "GET /properties/comparison",
+            "GET /agents",
+            "POST /properties",
+            "PUT /properties/update",
+            "POST /search-saved",
+            "GET /properties"
+          ],
+          "retrieved": [
+            "GET /properties",
+            "GET /properties/featured",
+            "GET /properties/features",
+            "POST /properties"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.5,
+          "token": 540,
+          "chunk_tokens": [
+            140,
+            88,
+            79,
+            120,
+            113
+          ]
+        },
+        {
+          "query": "Analyze the most common property features in New York City and generate a detailed amortization schedule for a $750,000 loan with a 3.8% interest rate over a period of 20 years.",
+          "solution": [
+            "GET /amortization-schedule",
+            "GET /properties/features"
+          ],
+          "retrieved": [
+            "GET /amortization-schedule",
+            "GET /location/trends",
+            "GET /properties",
+            "GET /properties/features",
+            "GET /property-value-estimate"
+          ],
+          "recall": 1.0,
+          "precision": 0.4,
+          "token": 1163,
+          "chunk_tokens": [
+            317,
+            198,
+            327,
+            140,
+            181
+          ]
+        },
+        {
+          "query": "Calculate the minimum and recommended down payment for purchasing a property and then delete an obsolete property listing with the specific ID provided.",
+          "solution": [
+            "DELETE /properties/{propertyId}",
+            "GET /down-payment-summary"
+          ],
+          "retrieved": [
+            "GET /down-payment-summary",
+            "GET /properties/history",
+            "GET /properties/{property_id}",
+            "POST /evaluate-affordability",
+            "POST /maintenance/request"
+          ],
+          "recall": 0.5,
+          "precision": 0.2,
+          "token": 777,
+          "chunk_tokens": [
+            120,
+            207,
+            178,
+            155,
+            117
+          ]
+        },
+        {
+          "query": "Evaluate whether a user with an annual income of $120,000 and monthly expenses of $3,000 can afford a property in Chicago, check the availability of maintenance scheduling for this property, retrieve all reviews for an identified agent managing it, add a new listing for a similar property in the same city, and save the search criteria for future reference.",
+          "solution": [
+            "POST /evaluate-affordability",
+            "GET /scheduling/availability",
+            "GET /reviews/{agentId}",
+            "POST /properties/add",
+            "POST /search-saved"
+          ],
+          "retrieved": [
+            "GET /properties",
+            "GET /recommendations",
+            "POST /evaluate-affordability",
+            "POST /properties",
+            "POST /reviews"
+          ],
+          "recall": 0.2,
+          "precision": 0.2,
+          "token": 889,
+          "chunk_tokens": [
+            207,
+            105,
+            130,
+            327,
+            120
+          ]
+        },
+        {
+          "query": "Find the most suitable agents recommended for a newly added property in Chicago with a focus on residential real estate, save the search criteria for similar properties in the area, calculate the monthly payment for a loan to finance the property purchase, evaluate the impact of interest rate changes on the loan terms, and retrieve the recommended down payment details.",
+          "solution": [
+            "GET /down-payment-summary",
+            "POST /calculate-payment",
+            "POST /properties",
+            "POST /search-saved",
+            "POST /rate-sensitivity-analysis",
+            "GET /recommendations"
+          ],
+          "retrieved": [
+            "GET /agents",
+            "GET /properties",
+            "GET /recommendations",
+            "POST /agents",
+            "POST /properties"
+          ],
+          "recall": 0.3333333333333333,
+          "precision": 0.4,
+          "token": 612,
+          "chunk_tokens": [
+            108,
+            182,
+            130,
+            113,
+            79
+          ]
+        },
+        {
+          "query": "Create a new property listing for a luxury condominium in Manhattan, calculate its estimated valuation based on key features, retrieve a list of agents specializing in luxury properties, retrieve all listed properties in Manhattan, calculate the monthly payment required to finance the property purchase, retrieve the estimated value of a property in Manhattan using its location and details, identify the most common property features in the area, update the details of a specific real estate agent overseeing the property, confirm a maintenance schedule for one of the luxury properties, and finally delete an outdated property listing from the platform.",
+          "solution": [
+            "POST /calculate-payment",
+            "GET /agents",
+            "GET /properties",
+            "POST /scheduling/confirm",
+            "GET /property-value-estimate",
+            "GET /properties/features",
+            "PUT /agents/{agentId}",
+            "POST /properties",
+            "GET /properties/valuation",
+            "DELETE /properties/{propertyId}"
+          ],
+          "retrieved": [
+            "GET /properties",
+            "GET /properties/features",
+            "GET /properties/valuation",
+            "GET /property-value-estimate",
+            "POST /properties"
+          ],
+          "recall": 0.5,
+          "precision": 1.0,
+          "token": 1152,
+          "chunk_tokens": [
+            367,
+            198,
+            140,
+            327,
+            120
+          ]
+        }
+      ]
+    }
+  ]
+}
